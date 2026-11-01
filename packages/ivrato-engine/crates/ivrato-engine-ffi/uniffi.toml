@@ -1,0 +1,7 @@
+[bindings.kotlin]
+package_name = "io.cbnventures.ivrato.engine"
+
+[bindings.swift]
+module_name = "IvratoEngine"
+ffi_module_name = "IvratoEngineFFI"
+generate_immutable_records = true

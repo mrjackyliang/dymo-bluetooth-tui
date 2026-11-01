@@ -1,0 +1,15 @@
+[package]
+name = "ivrato-engine-ffi"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+ivrato-engine-core = { path = "../ivrato-engine-core" }
+thiserror.workspace = true
+uniffi.workspace = true

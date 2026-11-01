@@ -1,0 +1,92 @@
+---
+id: review-and-edit-scans
+title: Review and Edit Scans
+description: Crop, straighten, rotate, and adjust each scan in review, choose which files Library keeps, and edit a saved scan later without changing its source.
+sidebar_position: 2
+keywords:
+  - ivrato
+  - review
+  - crop
+  - edge detection
+  - brightness and contrast
+  - edited copy
+tags:
+  - scanning
+  - editing
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Crop, straighten, and adjust every scan before Ivrato saves it, and choose which of its files Library keeps.
+
+## Review Opens After Every Scan
+
+A new scan stays unsaved until you finish its review. The review screen is titled "Review Scan", or "Review Scan 2" and so on with <Terminology title="Starts the next scan after each review" to="/docs/reference/terminology#automatic-scanning">automatic scanning</Terminology>.
+
+It has two tools: **Crop** and **Adjust**.
+
+## Crop the Photo
+
+When review opens, <Terminology title="Automatic suggestion of a photo's four corners" to="/docs/reference/terminology#edge-detection">edge detection</Terminology> looks for the photo's four corners.
+
+- "Photo corners detected. Zoom in and adjust any corner that needs it." means Ivrato found a crop.
+- "No clear border was found. Frame the photo with the crop handles." means you set the crop yourself.
+
+The crop is a <Terminology title="Four-corner crop that also straightens skew" to="/docs/reference/terminology#perspective-crop">perspective crop</Terminology>, so you match all four photo corners and Ivrato straightens skew when it saves.
+
+- Drag each corner handle into place. Zooming, up to 800%, and panning only change your view.
+- **Detect Photo Edges** runs <Terminology title="Automatic suggestion of a photo's four corners" to="/docs/reference/terminology#edge-detection">edge detection</Terminology> again, and **Reset Crop** clears the crop.
+
+## Adjust Tone and Rotation
+
+The **Adjust** tool makes simple corrections without changing the scanned file.
+
+- **Brightness** runs from −0.3 to 0.3, and **Contrast** runs from 0.5 to 1.5.
+- **Rotate 90°** turns the photo a quarter turn clockwise.
+- **Reset Adjustments** clears brightness, contrast, and rotation.
+
+## Compare with the Original
+
+On Mac, **Compare Original** in the toolbar shows the unedited scan, and **Show Edited** switches back. The toolbar also has **Rotate**, and **Reset**, which clears every edit.
+
+## Choose What to Keep
+
+Under **Keep in Library**, the <Terminology title="Which scan files Library keeps after review" to="/docs/reference/terminology#scan-retention">scan retention</Terminology> choice decides which files Ivrato saves. It's "Used as the default for every scanner", and Settings shows the same choice as **Keep after review**.
+
+| Choice   | What Library keeps                                                                                                                                                                                       |
+|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Original | The complete scan only, without your review edits.                                                                                                                                                       |
+| Cropped  | Only the reviewed crop, as a PNG. The complete scan is discarded.                                                                                                                                        |
+| Both     | The complete scan plus an <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology> of the reviewed crop. This is the default. |
+
+:::danger
+**Cropped** discards the complete scan when you save. Ivrato keeps only the cropped PNG, and the full scan can't be recovered later.
+:::
+
+Cropped and Both need a crop first. Until you detect or frame the photo, Ivrato shows "Detect or frame the photo before saving a cropped copy."
+
+## Save or Discard
+
+- **Save Scan** saves the files your choice keeps, and Ivrato confirms with "Scan saved to Library."
+- **Discard Scan** drops the scan without saving anything.
+
+## Edit a Saved Scan Later
+
+1. In Library, open a scan and choose **Review and Edit Scan**. The screen is titled "Edit Scan".
+2. Adjust the crop and tone. <Terminology title="Automatic suggestion of a photo's four corners" to="/docs/reference/terminology#edge-detection">Edge detection</Terminology> doesn't run on its own here, so choose **Detect Photo Edges** when you want it.
+3. Choose **Save Edited Copy**.
+
+Ivrato saves an <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology> as a separate PNG and confirms with "Edited copy saved. The source remains unchanged."
+
+## Export
+
+- After you save an <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology>, **Export** next to **Save Edited Copy** shares that copy.
+- In the scan's details, **Export Original** shares the complete scan, or **Export Cropped Scan** shares the crop when only the crop was kept.
+
+Each export shares one file through the system share sheet.
+
+## Related
+
+- [Scan a Photo](/docs/scanning/scan-a-photo)
+- [Manage the Library](/docs/library/manage-the-library)
+- [Settings](/docs/reference/settings)

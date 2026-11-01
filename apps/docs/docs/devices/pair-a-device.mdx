@@ -1,0 +1,92 @@
+---
+id: pair-a-device
+title: Pair a Device
+description: Add a printer, scanner, or demo device to Ivrato, tell nearby units apart, see how the app rechecks saved devices, and forget a device you no longer use.
+sidebar_position: 2
+keywords:
+  - ivrato
+  - pair a device
+  - bluetooth printer
+  - usb scanner
+  - forget device
+tags:
+  - devices
+  - pairing
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Add your printers and scanners to Ivrato once, so the app can find them again whenever they're on and nearby.
+
+## Open Pair a Device
+
+1. Open **Devices**.
+2. Choose **Pair a Device**, which also appears under "Add your first device" before you've added anything.
+
+Ivrato starts searching as soon as the sheet opens and shows "Searching nearby devices…" while it looks.
+
+:::info
+<Terminology title="Adding a device to Ivrato's saved device list" to="/docs/reference/terminology#pairing">Pairing</Terminology> happens inside Ivrato. <Terminology title="Adding a device to Ivrato's saved device list" to="/docs/reference/terminology#pairing">Pairing</Terminology> a printer in the system Bluetooth settings isn't needed and doesn't add it to Ivrato.
+:::
+
+## Add a Nearby Device
+
+The **Nearby devices** list shows only hardware that an installed <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> can identify, each marked "Available device".
+
+1. Turn on the printer or scanner. Keep a Bluetooth printer close by, or connect a USB scanner to your Mac.
+2. Compare the details under each name to find the right unit.
+3. Choose **Add Device**.
+
+Ivrato adds the device to **Your devices** and closes the sheet. If nothing appears, the sheet shows "No new supported devices found", and **Search Again** searches once more.
+
+## Try a Demo
+
+Under **Try a demo**, choose **Add Demo** next to the Demo Printer or the Demo Photo Scanner. <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">Demo devices</Terminology> let you try printing and scanning without hardware, as [Demo Devices](/docs/devices/demo-devices) describes.
+
+## Tell Nearby Units Apart
+
+Each device shows <Terminology title="Detail that tells units apart, like a USB ID" to="/docs/reference/terminology#identity-field">identity fields</Terminology> that help you choose the right unit.
+
+| Device              | Details shown                                                                                                                                                                                                                                                                                                                                               |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| DYMO LetraTag 200B  | <Terminology title="Hardware address that tells Bluetooth units apart" to="/docs/reference/terminology#mac-address">MAC address</Terminology>, read from the end of the printer's Bluetooth name                                                                                                                                                            |
+| Plustek ePhoto Z300 | <Terminology title="A distinct revision within one model, such as M21U" to="/docs/reference/terminology#hardware-variant">Hardware variant</Terminology>, <Terminology title="Vendor and product numbers that identify a USB model" to="/docs/reference/terminology#usb-id">USB ID</Terminology>, USB location, and USB serial when the scanner reports one |
+
+A <Terminology title="Hardware address that tells Bluetooth units apart" to="/docs/reference/terminology#mac-address">MAC address</Terminology> helps you tell units apart, but it doesn't prove the model.
+
+:::tip
+Ivrato identifies a Plustek ePhoto Z300 partly by the USB port it's connected to. After you move the scanner to another port, it appears as a new device, so it's recommended to forget the old entry and add the scanner again.
+:::
+
+## Availability and Readiness
+
+A saved device stays in **Your devices** while it's off or out of range. Its actions wait until Ivrato finds it again, and its <Terminology title="Status: Unavailable, Preparing, Ready, or Needs attention" to="/docs/reference/terminology#device-readiness">readiness</Terminology> label shows why.
+
+See [Device Status Labels](/docs/getting-started/app-tour#device-status-labels) for what each label means.
+
+## How Ivrato Rechecks Saved Devices
+
+- **Searching for new devices** starts only when you open **Pair a Device**, choose **Search Again**, or choose **Refresh Devices**.
+- **At launch**, Ivrato searches only when you've already added a physical printer or scanner.
+- **While Ivrato is open**, <Terminology title="Automatic recheck of saved devices while Ivrato is open" to="/docs/reference/terminology#periodic-discovery">periodic discovery</Terminology> rechecks your saved hardware: a 4-second Bluetooth scan for the LetraTag, repeated 8 seconds after each check ends, and a check of the Z300 about once a second.
+- **While Ivrato is closed**, nothing runs in the background.
+
+## Forget a Device
+
+1. Open the device from **Your devices**.
+2. Open the **Device Options** menu in the toolbar and choose **Forget Device**.
+
+Forgetting a device removes it from your list and leaves your Library unchanged. For the Plustek ePhoto Z300, Ivrato returns the scanner to idle first.
+
+## Saved Devices Stay on This Device
+
+Your device list is saved on this device only. <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> and <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archives</Terminology> don't include it, so you add your devices again on each iPhone, iPad, or Mac.
+
+## Nothing Appears
+
+- Check the model and platform on [Device Compatibility](/docs/devices/compatibility).
+- Make sure the device is on and nearby, or connected by USB on Mac.
+- If you declined the Bluetooth request, allow Bluetooth for Ivrato in your system settings.
+- On Mac, quit Plustek's own software, because only one app can use the Z300 at a time.
+- Read **Discovery issues** at the bottom of the sheet, which lists the errors found while searching.
+- See [Troubleshooting](/docs/help/troubleshooting) for more fixes.

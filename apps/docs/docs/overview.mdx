@@ -1,0 +1,70 @@
+---
+id: overview
+title: Overview
+description: Print labels and images and scan photos with Ivrato, a local-first app for iPhone, iPad, and Mac that is in development and has no public release yet.
+sidebar_position: 1
+keywords:
+  - ivrato
+  - overview
+  - label maker
+  - photo scanner
+  - local-first
+  - development status
+tags:
+  - overview
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Print labels and images and scan photos from one <Terminology title="Your work stays on your device by default" to="/docs/reference/terminology#local-first">local-first</Terminology> app for iPhone, iPad, and Mac, with every completed print and scan kept in one Library.
+
+## What Is Ivrato?
+
+Ivrato is an open-source app from CBN Ventures, released under the MIT license, that brings printing and scanning into one workspace. You design, print, scan, and keep your work in the same app.
+
+Support for each kind of hardware comes from a <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">device adapter</Terminology>, which declares what the device can do and which sizes or resolutions it offers. Ivrato shows only the actions that a device declares.
+
+## Development Status
+
+:::info
+Ivrato is in development and has no public release yet. No printer or scanner model is <Terminology title="A verified model enabled in a production release" to="/docs/reference/terminology#supported-device">Supported</Terminology> yet, and the current builds unlock every feature because purchases aren't built.
+:::
+
+The current development build does the following:
+
+- On iPhone, iPad, and Mac, it prints to the DYMO LetraTag 200B label printer over Bluetooth.
+- On Mac, it also scans with the Plustek ePhoto Z300 (M21U) photo scanner over USB.
+- In the Apple app, the <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology> let you try printing and scanning without hardware.
+- An Android app is in development, but it can't print or scan yet.
+
+## What You Can Do
+
+- **Print an image** — Place an image in a design, then pick the printer and output size in Print Preview. See [Print an Image](/docs/printing/print-an-image).
+- **Design a label** — Combine wrapping text in any installed font with an optional image. See [Design Editor](/docs/printing/design-editor).
+- **Scan a photo** — Crop, straighten, and adjust each scan before Ivrato saves it. See [Scan a Photo](/docs/scanning/scan-a-photo).
+- **Keep a Library** — Browse, rename, export, and delete completed prints and scans. See [Manage the Library](/docs/library/manage-the-library).
+- **Move your work** — Keep a private copy in iCloud, or export the whole Library to one <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> file. See [iCloud Sync](/docs/library/icloud-sync) and [Ivrato Archives](/docs/library/ivrato-archives).
+
+## Where Your Data Lives
+
+Ivrato is <Terminology title="Your work stays on your device by default" to="/docs/reference/terminology#local-first">local-first</Terminology>, so your designs, prints, and scans live in app storage on your device. <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology>, which is on by default, also keeps a copy of your whole Library in your private iCloud database.
+
+:::warning
+When another device has a newer iCloud copy, that copy replaces this device's whole Library. It's recommended to read [iCloud Sync](/docs/library/icloud-sync) before you use Ivrato on more than one device.
+:::
+
+The [Privacy Policy](/privacy-policy/) explains what Ivrato stores and where.
+
+## Platforms at a Glance
+
+| Platform        | Minimum version      | Hardware in the current build                                                                                                                                                                                |
+|-----------------|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| iPhone and iPad | iOS 17 and iPadOS 17 | DYMO LetraTag 200B and the <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology>                              |
+| Mac             | macOS 14             | DYMO LetraTag 200B, Plustek ePhoto Z300 (M21U), and the <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology> |
+| Android         | In development       | Finds a LetraTag but can't print or scan yet                                                                                                                                                                 |
+
+## Next Steps
+
+- **[Requirements](/docs/getting-started/requirements)** — Check the devices, versions, and permissions Ivrato needs.
+- **[First Steps](/docs/getting-started/first-steps)** — Add hardware or a <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo device</Terminology>, then make your first print and scan.
+- **[Device Compatibility](/docs/devices/compatibility)** — See the <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">support state</Terminology> of each model.

@@ -1,0 +1,45 @@
+{
+  "fill" : {
+    "automatic-gradient" : "display-p3:0.26065,0.11633,0.08166,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name" : "ivrato-scan-bar.svg",
+          "name" : "ivrato-scan-bar"
+        },
+        {
+          "glass" : true,
+          "image-name" : "ivrato-lines.svg",
+          "name" : "ivrato-lines"
+        },
+        {
+          "glass" : true,
+          "image-name" : "ivrato-sheet.svg",
+          "name" : "ivrato-sheet"
+        },
+        {
+          "glass" : true,
+          "image-name" : "ivrato-circle.svg",
+          "name" : "ivrato-circle"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

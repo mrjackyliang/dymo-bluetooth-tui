@@ -1,0 +1,72 @@
+---
+id: scan-a-photo
+title: Scan a Photo
+description: Open the scan dialog, choose a resolution, name and categorize your scans, and scan one photo or a whole stack before each review opens.
+sidebar_position: 1
+keywords:
+  - ivrato
+  - scan dialog
+  - resolution
+  - photo batches
+  - categories
+tags:
+  - scanning
+  - scan dialog
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Scan one photo or a whole stack, with a name and <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> for each scan, before Ivrato opens the review.
+
+## Open the Scan Dialog
+
+- On iPhone and iPad, open **Home** and choose **Scan** next to your scanner.
+- On Mac, open **Home** and choose **Open Scan**.
+- From a scanner's details, choose **Open Scan**.
+
+The scanner needs to show "Ready" first, as [Device Status Labels](/docs/getting-started/app-tour#device-status-labels) explains. The dialog opens as a sheet titled "Scan", with the scanner's name and status at the top.
+
+## Choose a Resolution
+
+Under **Acquisition**, **Resolution** lists the <Terminology title="A resolution a scanner declares, such as 300 DPI" to="/docs/reference/terminology#scan-mode">scan modes</Terminology> the scanner declares, such as **300 DPI** and **600 DPI** for the Plustek ePhoto Z300. A scanner that declares none, such as the Demo Photo Scanner, shows "Device default".
+
+## Name and Categorize
+
+These controls sit under **Save to Library** on iPhone and iPad, and under **Library** on Mac.
+
+- **Scan name** — The name each scan gets in Library, with "Photo scan" as the default.
+- **<Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">Category</Terminology>** — **Automatic** files the scan under a <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> named after the session's date and time. You can also pick an existing <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> or add one with **Create Category**.
+
+Every scan in one dialog session gets the same name and <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology>.
+
+## Automatic Scanning
+
+Turn on **<Terminology title="Starts the next scan after each review" to="/docs/reference/terminology#automatic-scanning">Automatic scanning</Terminology>** to scan a stack of photos one after another. Scanning starts right away, and after you save or discard each review, Ivrato waits for the next photo.
+
+- While it waits, the dialog shows "Waiting for a photo…".
+- Each review is numbered, such as "Review Scan 2".
+- <Terminology title="Starts the next scan after each review" to="/docs/reference/terminology#automatic-scanning">Automatic scanning</Terminology> stops when you turn it off, when you choose **Cancel**, or when a scan fails.
+
+## Start, Wait, or Cancel
+
+1. Choose **Start Scan**, or **Create Demo Scan** for the Demo Photo Scanner.
+2. While Ivrato works, the dialog shows "Scanning…" and "Keep the scanner connected until review opens."
+3. To stop early, choose **Cancel**. On Mac, the toolbar button reads **Close** and changes to **Stop** while a scan runs.
+
+When the scan finishes, review opens. A new scan isn't saved until you finish its review, as [Review and Edit Scans](/docs/scanning/review-and-edit-scans) describes.
+
+## Plustek ePhoto Z300 Tips
+
+- Start with the feeder empty, then insert the photo after you choose **Start Scan**.
+- Insert the photo within 60 seconds, or the scan stops with "Insert a photo into the Plustek ePhoto Z300 before scanning."
+- See [Plustek ePhoto Z300](/docs/devices/plustek-ephoto-z300) for image sizes and the scanner light.
+
+## Demo Scanner
+
+The Demo Photo Scanner makes a generated 640 × 400 pixel picture, so you can try the review steps without hardware. See [Demo Devices](/docs/devices/demo-devices).
+
+## Related
+
+- [Review and Edit Scans](/docs/scanning/review-and-edit-scans)
+- [Manage the Library](/docs/library/manage-the-library)
+- [Plustek ePhoto Z300](/docs/devices/plustek-ephoto-z300)

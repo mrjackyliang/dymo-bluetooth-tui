@@ -1,0 +1,81 @@
+---
+id: print-preview
+title: Print Preview
+description: Choose the printer, output size, and material for a design in Print Preview, check the exact image it will print, and see what Library saves afterward.
+sidebar_position: 3
+keywords:
+  - ivrato
+  - print preview
+  - output size
+  - materials
+  - exact preview
+tags:
+  - printing
+  - preview
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Choose where and how a design prints, and see the exact image the printer will receive before you print it.
+
+## Open Print Preview
+
+In the design editor, choose **Print**. Print Preview opens with the first ready printer and its first output already selected.
+
+If no printer is ready, Print Preview shows "No Printer Ready" with "Pair and power on a supported printer before printing this design."
+
+## Choose a Destination
+
+Under **Destination**, choose these options:
+
+- **Printer** — The printers you've added that are ready now.
+- **Output** — The <Terminology title="An output size that a printer declares" to="/docs/reference/terminology#print-area">print areas</Terminology> the printer declares. There are no custom width or height fields.
+- **Material** — The tape or media color shown in the preview, when the printer offers materials.
+
+Choosing another printer selects its first output, and choosing another output selects its default material.
+
+## Read the Exact Preview
+
+**Exact Preview** shows the <Terminology title="Device-ready image that's previewed, printed, and saved" to="/docs/reference/terminology#prepared-output">prepared output</Terminology> along with these details:
+
+- **Output size** — The full size of the finished print, such as a label's <Terminology title="Full length of the finished label, margins included" to="/docs/reference/terminology#cut-length">cut length</Terminology> by its tape width.
+- **<Terminology title="The part of the media that can receive print" to="/docs/reference/terminology#printable-area">Printable area</Terminology>** — The part of the media that can receive print.
+- **Material** — The material you chose.
+- The printer's <Terminology title="Placement tolerance note shown under the preview" to="/docs/reference/terminology#alignment-notice">alignment notice</Terminology>, when it has one.
+
+A caption describes the preview. Black-and-white printers show "Exact prepared dots are shown in black on the selected material.", and other printers show "The exact adapter-prepared image shown here will be printed."
+
+On Mac, the preview fills the main area and the controls sit in the side panel.
+
+## Automatic Length
+
+For continuous tape, the **Output** menu shows the label name with "automatic" and a length range in millimeters. Ivrato picks the length from the design's text, image, and canvas shape within that range, which is its <Terminology title="Label length chosen from content within set limits" to="/docs/reference/terminology#automatic-length">automatic length</Terminology>.
+
+## Black-and-White Printers
+
+On a black-and-white printer such as the DYMO LetraTag 200B, Print Preview shows text in black on a white background, whatever colors the design uses. Images become black dots, with a dither pattern for gray areas.
+
+## Print and Save
+
+1. Check the preview.
+2. Choose **Print Design**, or **Run Demo Print** for the Demo Printer.
+
+While the job runs, **Job Status** shows "Printing label…", followed by "Design print saved to Library." when it succeeds.
+
+Print Preview is <Terminology title="What you see is what you get" to="/docs/reference/terminology#wysiwyg">WYSIWYG</Terminology>: the printer receives the image it shows. Library then saves that image along with the design and its original image.
+
+:::tip
+Switching the printer or the output redraws the preview without a warning, so it's worth checking the preview again after each change.
+:::
+
+## When a Print Fails or Is Uncertain
+
+- An error from the printer appears under **Job Status**, and Ivrato doesn't save a failed print to Library.
+- If the LetraTag doesn't reply within 30 seconds, Ivrato shows "The LetraTag did not respond in time." The label may still have printed, so it's recommended to check the printer before you print again.
+- See [Printer Messages](/docs/devices/dymo-letratag-200b#printer-messages) for every LetraTag message.
+
+## Related
+
+- [Design Editor](/docs/printing/design-editor)
+- [Print an Image](/docs/printing/print-an-image)
+- [DYMO LetraTag 200B](/docs/devices/dymo-letratag-200b)

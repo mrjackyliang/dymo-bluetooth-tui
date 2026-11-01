@@ -1,0 +1,113 @@
+---
+id: architecture
+title: Architecture
+description: See how Ivrato's SwiftUI views, app model, device registry, adapters, protocol code, and native transports fit together, and where the Rust engine sits today.
+sidebar_position: 1
+keywords:
+  - ivrato
+  - architecture
+  - device adapter
+  - device registry
+  - ivratocore
+tags:
+  - contributing
+  - architecture
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Trace a print or a scan from the SwiftUI views down to the hardware so you know where each kind of change belongs.
+
+## Layers
+
+| Layer                                                                                                                                                 | Where it lives                                                        | What it owns                                                                                                                                                                                                |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Views                                                                                                                                                 | `apps/apple/Sources/Views`                                            | SwiftUI screens, which never name a device brand.                                                                                                                                                           |
+| App model                                                                                                                                             | `apps/apple/Sources/App/AppModel.swift`                               | Saved devices, <Terminology title="Status: Unavailable, Preparing, Ready, or Needs attention" to="/docs/reference/terminology#device-readiness">readiness</Terminology>, jobs, Library refresh, and iCloud. |
+| <Terminology title="Router that sends each request to its adapter" to="/docs/reference/terminology#device-registry">Device registry</Terminology>     | `DeviceRegistry.swift`                                                | Discovery across every <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> and routing to the owning one.            |
+| <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">Device adapters</Terminology>    | `DYMOLetraTagAdapter.swift`, `PlustekEPhotoZ300Adapter.swift`         | One device family each, plus `SimulatedPrinterAdapter` and `SimulatedScannerAdapter`.                                                                                                                       |
+| <Terminology title="Code that builds and reads one device's commands" to="/docs/reference/terminology#protocol-engine">Protocol engines</Terminology> | `DYMOLetraTagEncoder.swift`, `PlustekEPhotoZ300M21Protocol.swift`     | Commands, replies, and raster data for one device family.                                                                                                                                                   |
+| <Terminology title="Native Bluetooth or USB code that moves bytes" to="/docs/reference/terminology#transport">Transports</Terminology>                | `BluetoothGATTTransport.swift`, `PlustekEPhotoZ300USBTransport.swift` | Core Bluetooth and macOS USB I/O.                                                                                                                                                                           |
+
+Everything below the app model lives in the `IvratoCore` Swift package at `packages/IvratoCore/Sources/IvratoCore`. Only `AppModel` names concrete types, such as `DYMOLetraTagAdapter`, when it builds the <Terminology title="Router that sends each request to its adapter" to="/docs/reference/terminology#device-registry">registry</Terminology>.
+
+## Capability Model
+
+`DeviceCapability` has three cases: `printing`, `scanning`, and `calibration`. Views show an action only when the device's <Terminology title="One discovered unit with its identity and capabilities" to="/docs/reference/terminology#device-descriptor">descriptor</Terminology> declares the matching <Terminology title="An action a device declares, such as printing" to="/docs/reference/terminology#capability">capability</Terminology>.
+
+`DeviceRegistry` checks the declared <Terminology title="An action a device declares, such as printing" to="/docs/reference/terminology#capability">capability</Terminology> and the owning <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> before it routes a request. It throws `unsupportedCapability`, `adapterUnavailable`, or `unsupportedScanMode` when a check fails.
+
+## Adapter Contract
+
+Every <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> conforms to `DeviceAdapter`, which requires `identifier` and `discover()`. It also has `discoveryRequiresUserAction`, `refreshesPairedDevicesPeriodically`, and `periodicDiscoveryIntervalSeconds`, which default to `false`, `false`, and `8`.
+
+| Protocol                          | Adds                                                                        |
+|-----------------------------------|-----------------------------------------------------------------------------|
+| `DeviceSessionManagingAdapter`    | `sessionPolicy`, `activate(_:)`, and `deactivate(_:)`                       |
+| `DeviceSessionReconcilingAdapter` | `reconcileSession(for:discoveredDevice:)`                                   |
+| `PrintingDeviceAdapter`           | `preparePrint(_:on:)` and `print(_:on:)`                                    |
+| `ScanningDeviceAdapter`           | `scan(_:on:)`                                                               |
+| `CalibratingDeviceAdapter`        | `calibrationRequirements(on:)` and `calibrate(on:awaitStartAuthorization:)` |
+
+`discover()` returns one <Terminology title="One discovered unit with its identity and capabilities" to="/docs/reference/terminology#device-descriptor">device descriptor</Terminology> per unit, with its `identityFields`, `printAreas`, and `scanModes`. A <Terminology title="One discovered unit with its identity and capabilities" to="/docs/reference/terminology#device-descriptor">descriptor</Terminology> has no connection-type field.
+
+`AppModel` registers `DYMOLetraTagAdapter`, `SimulatedPrinterAdapter`, and `SimulatedScannerAdapter` in every build, and adds `PlustekEPhotoZ300Adapter` on macOS. With the `--ivrato-ui-testing` launch argument, it registers only the two simulated types.
+
+## Discovery, Presence, and Sessions
+
+- `DeviceRegistry.discover(includeUserInitiatedAdapters:)` skips any <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> whose `discoveryRequiresUserAction` is `true` unless the user started the search. The LetraTag and Z300 types both set it.
+- At launch, `AppModel.load()` includes them only when a physical device is already saved.
+- `AppModel.monitorPairedDevices()` runs one loop for each type that opts into <Terminology title="Automatic recheck of saved devices while Ivrato is open" to="/docs/reference/terminology#periodic-discovery">periodic discovery</Terminology>. The LetraTag loop waits 8 seconds between 4-second Bluetooth scans, and the Z300 loop waits 1 second.
+- `DeviceSessionPolicy` is `onDemand` or `whileApplicationRuns`, and the Z300 uses `whileApplicationRuns` for its <Terminology title="A device kept ready while Ivrato runs" to="/docs/reference/terminology#retained-session">retained session</Terminology>. On-demand devices are ready when discovery finds them, while retained devices become ready only after `activate(_:)` succeeds.
+- On macOS, `IvratoApplicationDelegate` delays termination until `AppModel.shutdown()` ends every <Terminology title="A device kept ready while Ivrato runs" to="/docs/reference/terminology#retained-session">retained session</Terminology>.
+- Saved devices are JSON-encoded <Terminology title="One discovered unit with its identity and capabilities" to="/docs/reference/terminology#device-descriptor">descriptors</Terminology> in `UserDefaults` under `ivrato.pairedDevices`, matched by `id` plus `adapterIdentifier`.
+
+## Calibration Authorization
+
+`calibrate(on:awaitStartAuthorization:)` implements <Terminology title="Your Start Calibration choice before anything moves" to="/docs/reference/terminology#calibration-authorization">calibration authorization</Terminology>. The <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> detects and settles the material, awaits the app-owned authorization closure, then checks the material again before its first movement command.
+
+`DeviceDetailView` already has the shared flow, from **Prepare Calibration** to **Start Calibration**. No shipping <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> declares `calibration`, so only a test stub in `DeviceRegistryTests` exercises it, and `DeviceCalibrationResult` carries only `completedAt`.
+
+## Printing Pipeline
+
+1. `PrintAreaResolver.resolve` picks the width of a variable-length <Terminology title="An output size that a printer declares" to="/docs/reference/terminology#print-area">print area</Terminology> from the design's text, image, and canvas shape.
+2. `PrintDesignView` copies the design onto that size, forcing black text on white for monochrome areas, and `DesignRasterizer.render` draws it.
+3. `DeviceRegistry.preparePrint` asks the owning <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> for the <Terminology title="Device-ready image that's previewed, printed, and saved" to="/docs/reference/terminology#prepared-output">prepared output</Terminology>, which Print Preview shows.
+4. `AppModel.printDesign` sends that same image through `DeviceRegistry.print`.
+5. `JobLibrary.savePrint` stores the image with the source design and the source image.
+
+## Scanning Pipeline
+
+1. `DeviceRegistry.scan` checks the requested <Terminology title="A resolution a scanner declares, such as 300 DPI" to="/docs/reference/terminology#scan-mode">scan mode</Terminology> against the `scanModes` the device declares.
+2. `AppModel` holds the result in memory as a `PendingScan`, and nothing reaches Library before review finishes.
+3. `ScanImageProcessor` runs <Terminology title="Automatic suggestion of a photo's four corners" to="/docs/reference/terminology#edge-detection">edge detection</Terminology> with Vision rectangle detection on a copy of at most 1,600 pixels. It also applies the perspective correction, rotation, and tone settings.
+4. `JobLibrary.saveScan` writes files according to `ScanSaveOption`, which is `original`, `cropped`, or `both`.
+
+## Storage and Sync
+
+Library files live under `Application Support/Ivrato` on the device.
+
+| Path                            | Contents                                                                                                                                          |
+|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| `projects/<UUID>/project.json`  | A design, with its image file in the same folder                                                                                                  |
+| `records/<UUID>.json`           | A Library record                                                                                                                                  |
+| `artifacts/<UUID>.<ext>`        | The saved print or scan image                                                                                                                     |
+| `artifacts/<UUID>-source.<ext>` | The source image of a printed design                                                                                                              |
+| `artifacts/<UUID>-edited.png`   | The <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology> of a scan |
+| `scan-edits/<UUID>.json`        | A scan's review settings                                                                                                                          |
+
+`IvratoArchiveStore` turns both libraries into one <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology>. <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> uploads that same data to one <Terminology title="Apple's iCloud database service, used for Library sync" to="/docs/reference/terminology#cloudkit">CloudKit</Terminology> record, `primary-library` of type `IvratoLibrarySnapshot`, and imports a newer snapshot in `replace` mode.
+
+## Where the Rust Engine Fits
+
+The <Terminology title="Portable Rust rules shared with the apps through UniFFI" to="/docs/reference/terminology#ivrato-engine">Ivrato Engine</Terminology> in `packages/ivrato-engine` isn't linked into the apps. `IvratoCore` adds it only when `IVRATO_INCLUDE_RUST_ENGINE=1` is set, and only its tests depend on it, as [Portable Engine](/docs/contributing/portable-engine) explains.
+
+## Android Client
+
+The Android app in `apps/android` uses Jetpack Compose and a Room database, without a <Terminology title="Router that sends each request to its adapter" to="/docs/reference/terminology#device-registry">device registry</Terminology>. Its shell calls the LetraTag Bluetooth manager directly, which checks the printer's service and characteristics and then disconnects without writing.
+
+## Related
+
+- [Build from Source](/docs/contributing/build-from-source)
+- [Portable Engine](/docs/contributing/portable-engine)
+- [Hardware Qualification](/docs/contributing/hardware-qualification)

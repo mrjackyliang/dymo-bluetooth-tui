@@ -1,0 +1,100 @@
+---
+id: design-editor
+title: Design Editor
+description: Build labels and image designs with the Design, Text, Image, and Canvas tools, then save, reopen, delete, or print each design from Create.
+sidebar_position: 2
+keywords:
+  - ivrato
+  - design editor
+  - label design
+  - fonts
+  - canvas
+tags:
+  - printing
+  - editor
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Build labels and image designs with four editing tools, then save them in Create and print them on any ready printer.
+
+## Start a Design
+
+In **Create**, choose a starter:
+
+- **New label** — Opens on the **Text** tool with a 100 × 30 mm canvas.
+- **New image design** — Opens on the **Image** tool with a 100 × 100 mm canvas.
+
+To continue a saved design, choose it under **Your designs**.
+
+## Working Canvas
+
+New designs start on a neutral <Terminology title="Editing area whose shape isn't the printed size" to="/docs/reference/terminology#working-canvas">working canvas</Terminology>, not on a printer's size. The canvas header reads "Output size is chosen with the printer", because you pick the printer and output in Print Preview.
+
+Saving a design never ties it to a printer, so any ready printer can print it later.
+
+## Design Tool
+
+- **Design name** — The name shown in Create, which also names the Library item when you print.
+- **Design type** — Label, Image, or Other, which sets how Create and Library describe the design.
+
+## Text Tool
+
+Each design has one block of text.
+
+| Control        | What it does                                                                                                    |
+|----------------|-----------------------------------------------------------------------------------------------------------------|
+| **Label text** | Sets the text, which wraps to the canvas width. The font shrinks when one line would be taller than the canvas. |
+| **Font**       | Opens **Choose Font**, a searchable list of installed fonts plus **System Default**, which uses Helvetica.      |
+| **Size**       | Runs from 8 to 96 pt, with 28 pt as the default.                                                                |
+| **Alignment**  | Aligns text left, center, or right, with center as the default.                                                 |
+| **Text color** | Sets the text color, with black as the default.                                                                 |
+
+## Image Tool
+
+Each design can hold one image.
+
+| Control                               | What it does                                                  |
+|---------------------------------------|---------------------------------------------------------------|
+| **Choose Image** or **Replace Image** | Picks a PNG, JPEG, HEIC, or TIFF file.                        |
+| **Framing**                           | Chooses **Fit** or **Fill**, and a new image starts at Fit.   |
+| **Scale**                             | Runs from 25% to 400%.                                        |
+| **Horizontal** and **Vertical**       | Move the image across the canvas, from −100% to +100%.        |
+| **Rotation**                          | Runs from −180° to 180°.                                      |
+| **Opacity**                           | Runs from 10% to 100%.                                        |
+| **Reset Placement**                   | Returns the image to Fit at 100%, with no offset or rotation. |
+| **Remove**                            | Takes the image out of the design.                            |
+
+## Canvas Tool
+
+**Canvas color** sets the background, with **White**, **Cream**, and **Black** presets. Black-and-white printers replace it with white in Print Preview, along with black text.
+
+## Zoom
+
+The zoom controls above the canvas run from 50% to 200%, and choosing the percentage resets it to 100%. Zoom changes only your view, never the saved or printed design.
+
+## Save, Reopen, and Delete
+
+- Choose **Save** on iPhone and iPad, or **Save Design** on Mac, and Ivrato confirms with "Saved to Create."
+- Saved designs appear under **Your designs** in Create, where you choose one to reopen it.
+- **Delete Design** removes a saved design after you confirm. Library items you printed from it stay available.
+
+## Print a Design
+
+Choose **Print** to open Print Preview with the current design, even before you save it. [Print Preview](/docs/printing/print-preview) covers the rest.
+
+## Edit a Completed Print
+
+In Library, open a print and choose **Edit Copy in Create**. Ivrato saves an <Terminology title="A new design made from a completed print" to="/docs/reference/terminology#editable-copy">editable copy</Terminology> as a new design, opens it in the editor, and leaves the Library item unchanged.
+
+Prints without saved design data become a design built from the saved image or text instead.
+
+## Subscription Status
+
+The full design editor is planned to be part of a future <Terminology title="Future paid plan for label and design authoring" to="/docs/reference/terminology#planned-subscription">subscription</Terminology>, and every build unlocks it today. See [Free and Subscription](/docs/getting-started/free-and-subscription).
+
+## Related
+
+- [Print an Image](/docs/printing/print-an-image)
+- [Print Preview](/docs/printing/print-preview)
+- [Manage the Library](/docs/library/manage-the-library)

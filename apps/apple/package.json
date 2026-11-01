@@ -1,0 +1,20 @@
+{
+  "name": "ivrato-app-apple",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "nova utility run-scripts --parallel --node-env development \"dev:*\"",
+    "dev:project": "xcodegen generate",
+    "check": "nova utility run-scripts --sequential \"check:*\"",
+    "check:project": "./scripts/verify.sh",
+    "build": "nova utility run-scripts --sequential --node-env production \"build:*\"",
+    "build:project": "xcodegen generate",
+    "build:app": "./scripts/verify.sh build",
+    "launch:macos": "./scripts/xcode-launch-macos.sh",
+    "qualification:printmaker-allocation-drop": "./scripts/printmaker-allocation-drop-qualification.sh"
+  },
+  "engines": {
+    "node": "^22 || ^24 || ^26"
+  }
+}

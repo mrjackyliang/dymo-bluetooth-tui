@@ -1,0 +1,16 @@
+{
+  "name": "ivrato-package-core",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "check": "nova utility run-scripts --sequential \"check:*\"",
+    "check:test": "swift test --scratch-path ../../build/swiftpm",
+    "build": "swift build --configuration release --scratch-path ../../build/swiftpm-release",
+    "hardware:z300-calibration-dry-run": "npm run bindings:build --workspace ivrato-package-engine && npm run qualification:bindings:swift --workspace ivrato-package-engine && IVRATO_INCLUDE_RUST_ENGINE=1 IVRATO_Z300_HARDWARE_CALIBRATION_DRY_RUN=1 swift test --scratch-path ../../build/swiftpm-calibration --filter PlustekEPhotoZ300M21CalibrationProtocolTests/testCalibratesPhysicalHardwareWhenEnabled",
+    "hardware:z300-calibration-sheet-recovery": "IVRATO_Z300_HARDWARE_CALIBRATION_SHEET_RECOVERY=1 swift test --scratch-path ../../build/swiftpm-calibration-sheet-recovery --filter PlustekEPhotoZ300M21CalibrationProtocolTests/testRecoversPhysicalCalibrationSheetWhenEnabled"
+  },
+  "engines": {
+    "node": "^22 || ^24 || ^26"
+  }
+}

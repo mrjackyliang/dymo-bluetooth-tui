@@ -1,0 +1,75 @@
+---
+id: hardware-qualification
+title: Hardware Qualification
+description: See how Ivrato records support states for hardware, which opt-in hardware tests maintainers can run today, and which parts of qualification are still planned.
+sidebar_position: 3
+keywords:
+  - ivrato
+  - hardware qualification
+  - support states
+  - hardware tests
+  - diagnostics
+tags:
+  - contributing
+  - qualification
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Back every hardware support claim with physical testing, and see which parts of that process exist in the code today.
+
+## Why Qualification Exists
+
+The project rules allow a support claim only after a model's required workflows pass on a physical device with reviewed evidence. Each <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">support state</Terminology> therefore reflects what testing has shown, never what a model is expected to do.
+
+## Support States in Code
+
+- `DeviceSupportStatus` in `packages/ivrato-engine/crates/ivrato-engine-core/src/z300.rs` has the cases `Recognized`, `Qualification`, `Verified`, and `Supported`, and the FFI crate exports it.
+- `plustek_ephoto_z300_variant` marks the M11U, `07B3:131C`, as <Terminology title="Known hardware whose printing or scanning stays off" to="/docs/reference/terminology#recognized-device">Recognized</Terminology> and the M21U, `07B3:143D`, as in <Terminology title="Maintainer-directed physical testing of a candidate model" to="/docs/reference/terminology#qualification">Qualification</Terminology>.
+- The LetraTag has no recorded state, and no Swift or Kotlin code reads the states yet.
+
+See [Support States](/docs/devices/compatibility#support-states) for what each state means.
+
+## What Exists Today
+
+Maintainers can run opt-in hardware tests in `packages/IvratoCore`, which skip unless an environment variable turns them on.
+
+| Variable                                          | What it turns on                                                                                                                                                                                                           |
+|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `IVRATO_Z300_HARDWARE_TEST`                       | A discovery test against a connected Z300, when set to `1`.                                                                                                                                                                |
+| `IVRATO_Z300_HARDWARE_SCAN_DPI`                   | A physical M21U scan at `300` or `600`, together with the next variable.                                                                                                                                                   |
+| `IVRATO_Z300_HARDWARE_SCAN_OUTPUT`                | The file path where the physical scan test writes its image.                                                                                                                                                               |
+| `IVRATO_Z300_HARDWARE_DIAGNOSTICS`                | A diagnostic <Terminology title="Native Bluetooth or USB code that moves bytes" to="/docs/reference/terminology#transport">transport</Terminology> for the scan test, when set to `1`.                                     |
+| `IVRATO_Z300_HARDWARE_PREFLIGHT_ONLY`             | A preflight-only run of the scan test, when set to `1`.                                                                                                                                                                    |
+| `IVRATO_Z300_HARDWARE_CALIBRATION_DRY_RUN`        | The <Terminology title="Scanner maintenance that measures the sensor with a sheet" to="/docs/reference/terminology#calibration">calibration</Terminology> dry run, which blocks every flash erase and write.               |
+| `IVRATO_Z300_HARDWARE_CALIBRATION_SHEET_RECOVERY` | Discharge of a <Terminology title="Manufacturer sheet used only for scanner calibration" to="/docs/reference/terminology#calibration-sheet">calibration sheet</Terminology> left in the feeder, with flash writes blocked. |
+
+The last two run through workspace scripts:
+
+```bash
+# Run the flash-blocked Z300 calibration dry run.
+npm run hardware:z300-calibration-dry-run --workspace ivrato-package-core
+
+# Discharge a calibration sheet left in the Z300 feeder.
+npm run hardware:z300-calibration-sheet-recovery --workspace ivrato-package-core
+```
+
+The dry run builds Swift bindings for the <Terminology title="Portable Rust rules shared with the apps through UniFFI" to="/docs/reference/terminology#ivrato-engine">Ivrato Engine</Terminology> first and sets `IVRATO_INCLUDE_RUST_ENGINE=1`, because its checks call the Rust <Terminology title="Scanner maintenance that measures the sensor with a sheet" to="/docs/reference/terminology#calibration">calibration</Terminology> functions.
+
+## Planned Process
+
+`VISION.md` describes the planned <Terminology title="Maintainer-directed physical testing of a candidate model" to="/docs/reference/terminology#qualification">qualification</Terminology> process: signed candidate builds, guided physical checks, a diagnostic export, a device-testing report, and maintainer review. None of these exist yet, so there's no <Terminology title="Maintainer-directed physical testing of a candidate model" to="/docs/reference/terminology#qualification">qualification</Terminology> build, diagnostic export, or device-testing issue form.
+
+## Diagnostics and Privacy
+
+The project rules require any hardware diagnostic export to be local and started by the user, and to leave out captured content by default. Diagnostic export isn't built yet.
+
+## Offering Hardware
+
+`VISION.md` states that the project doesn't accept unverified hardware claims or unsolicited device implementations as proof of support. The repository has no device-testing form yet.
+
+## Related
+
+- [Device Compatibility](/docs/devices/compatibility)
+- [Portable Engine](/docs/contributing/portable-engine)
+- [Architecture](/docs/contributing/architecture)

@@ -1,0 +1,60 @@
+---
+title: "Building Ivrato: One Workspace for Printers and Scanners"
+description: Ivrato is an open-source app in development that brings printers and scanners into one local-first workspace on iPhone, iPad, and Mac.
+slug: building-ivrato
+authors:
+  - mrjackyliang
+keywords:
+  - ivrato
+  - label printer
+  - photo scanner
+  - local-first
+  - open source
+  - hardware testing
+tags:
+  - development
+  - printing
+  - scanning
+---
+
+If you own more than one printer or scanner, you probably juggle a separate vendor app for each, with its own editor, its own way of finding devices, and its own file handling. Some of those apps become obsolete while the hardware still works.
+
+Ivrato is our answer: an open-source app for iPhone, iPad, and Mac, now in development, that brings printers and scanners into one local-first workspace.
+
+{/* truncate */}
+
+## Why We Built It
+
+We wanted one app for the hardware people already own, with the same editor, Library, and steps no matter which brand made the device. A device adapter declares what each kind of hardware can do and which sizes or resolutions it offers, and Ivrato shows only those actions.
+
+We also wanted support claims that come from testing, not guesses.
+
+## What It Does
+
+The current development build lets you:
+
+- **Print an image** — Place a photo or graphic in a design, then pick the printer and output size in Print Preview.
+- **Design a label** — Combine wrapping text in any installed font with an optional image.
+- **Scan a photo** — Crop, straighten, and adjust each scan, then keep the original scan, the reviewed crop, or both.
+- **Keep a Library** — Browse, rename, export, and delete every completed print and scan in one gallery.
+- **Move your work** — Export the whole Library as one archive file and import it on another device.
+
+Print Preview shows the exact image the printer will receive, and Library saves that same image. Every output size comes from what the printer declares, and there are no custom size fields.
+
+Your designs, prints, and scans live on your device, and iCloud sync, on by default, keeps a private copy. The app has no other network code and no analytics or tracking.
+
+Printing an imported image and scanning are planned to stay free, while a future subscription would cover label creation and the full design editor. There's no purchase code yet, so development builds unlock everything.
+
+## Support Is a Test Result
+
+Ivrato uses four support states: Recognized, Qualification, Verified, and Supported. Only physical testing with reviewed evidence moves a model up, so the built-in demo devices never count toward support.
+
+The development build prints to the DYMO LetraTag 200B over Bluetooth on iPhone, iPad, and Mac, and scans with the Plustek ePhoto Z300 (M21U) over USB on Mac. The Z300 M21U is in Qualification, the LetraTag hasn't been assigned a state yet, and no model is Supported yet.
+
+## What Is Next
+
+Ivrato has no public release yet and isn't in the App Store, though contributors can [build it from source](/docs/contributing/build-from-source). An Android app is in development, but it can't print or scan yet.
+
+The planned qualification process for candidate hardware, with official test builds and diagnostic exports, isn't built yet.
+
+Head to the [Overview](/docs/overview) to see what the current development build does.

@@ -1,0 +1,67 @@
+---
+id: platform-support
+title: Platform Support
+description: Compare what Ivrato does today on iPhone, iPad, Mac, and Android, from Bluetooth printing and USB scanning to Library sync, archives, and minimum versions.
+sidebar_position: 4
+keywords:
+  - ivrato
+  - platform support
+  - ios
+  - macos
+  - android
+  - usb scanning
+tags:
+  - getting started
+  - platforms
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Compare what Ivrato can do on each platform so you know which device to use for printing and scanning.
+
+## What Works Where
+
+| Feature                                                                                                                                              | iPhone and iPad | Mac | Android                               |
+|------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|-----|---------------------------------------|
+| Print to the DYMO LetraTag 200B over Bluetooth                                                                                                       | Yes             | Yes | Finds the printer but can't print     |
+| Scan with the Plustek ePhoto Z300 over USB                                                                                                           | No              | Yes | No                                    |
+| <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">Demo devices</Terminology> | Yes             | Yes | Can be added, but can't print or scan |
+| Design editor and Print Preview                                                                                                                      | Yes             | Yes | No                                    |
+| Scan review                                                                                                                                          | Yes             | Yes | No                                    |
+| Library                                                                                                                                              | Yes             | Yes | Browse and filter only                |
+| <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology>                | Yes             | Yes | No                                    |
+| Ivrato <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archives</Terminology>         | Yes             | Yes | Import and export                     |
+
+## Minimum Versions
+
+- **iPhone and iPad** — iOS 17 or iPadOS 17.
+- **Mac** — macOS 14.
+- **Android** — No release yet. The app in development requires Android 7.0 (API level 24) or later.
+
+## Why USB Scanning Is Mac Only
+
+The Plustek ePhoto Z300 connects over USB, and Ivrato's Z300 support is built only into the Mac app. The iPhone and iPad app has no USB support, so it doesn't list the Z300 even when it's connected.
+
+On iPhone and iPad, the Demo Photo Scanner is the only scanner you can use today.
+
+## Native Layouts
+
+The iPhone and iPad app uses a tab bar, and the Mac app uses a sidebar with side panels of controls. Both share the same kinds of devices, designs, Library items, <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> format, and iCloud container.
+
+See the [App Tour](/docs/getting-started/app-tour) for each layout.
+
+## Android Status
+
+An Android app is in development, and today it can do the following:
+
+- Find a DYMO LetraTag 200B over Bluetooth and check its connection, without printing.
+- Add the <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology>.
+- Keep a local Library, browse it with filters, and import or export Ivrato <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archives</Terminology>.
+
+It can't print, scan, edit designs, use iCloud, or remove a device yet. When you import an <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> on Android and export it again, the new file leaves out some details, such as image placement in designs and scan <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">categories</Terminology>.
+
+## Related
+
+- [Requirements](/docs/getting-started/requirements)
+- [Device Compatibility](/docs/devices/compatibility)
+- [Ivrato Archives](/docs/library/ivrato-archives)

@@ -1,0 +1,74 @@
+---
+id: ivrato-archives
+title: Ivrato Archives
+description: Export your whole Library to one portable .ivrato file, import an archive to merge its contents, and keep your archives private because they aren't encrypted.
+sidebar_position: 3
+keywords:
+  - ivrato
+  - archives
+  - export
+  - import
+  - backup
+tags:
+  - library
+  - archives
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Back up or move your whole Library as one portable file that you can import on another iPhone, iPad, or Mac.
+
+## Export the Library
+
+1. Open **Settings**.
+2. Under **Library Transfer**, choose **Export**.
+3. Choose where to save the file, which is named "Ivrato Library" by default.
+
+Ivrato confirms with "Ivrato archive exported."
+
+## Import an Archive
+
+1. Open **Settings**.
+2. Under **Library Transfer**, choose **Import**.
+3. Pick a `.ivrato` file, or a `.json` file in the same format.
+
+Ivrato confirms with "Ivrato archive imported."
+
+:::info
+Importing adds the <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology>'s contents to your Library instead of replacing it. Items you already have are skipped, and when a design exists in both places, Ivrato keeps the copy that changed most recently.
+:::
+
+Opening an <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> from the Files app or Finder doesn't import it, so use **Import** in Settings instead.
+
+## What an Archive Contains
+
+- Designs and their images.
+- Completed prints, with the printed image, the design, and the original image.
+- Scans, with their <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copies</Terminology> and review settings.
+- Each item's name, date, device name, and scan <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology>.
+
+An <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> doesn't contain your saved device list, which stays on each device.
+
+## Archive Format
+
+:::info
+An <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> is one JSON file in format version 1, with every file embedded as Base64 text. Ivrato rejects other format versions with "This Ivrato archive uses unsupported format version" followed by the version number.
+:::
+
+## Keep Archives Private
+
+:::warning
+<Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">Archives</Terminology> aren't encrypted, so anyone with the file can open your designs, prints, and scans. It's recommended to store them only where you trust who has access.
+:::
+
+## Recommended Backup Routine
+
+1. Export an <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> after an important scanning or design session.
+2. Keep the file in a place with its own backup, such as an external drive.
+3. Export a fresh <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> before you turn <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> back on, as [iCloud Sync](/docs/library/icloud-sync) explains.
+
+## Related
+
+- [iCloud Sync](/docs/library/icloud-sync)
+- [Manage the Library](/docs/library/manage-the-library)
+- [Settings](/docs/reference/settings)

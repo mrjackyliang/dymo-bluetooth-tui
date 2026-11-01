@@ -1,0 +1,95 @@
+---
+id: dymo-letratag-200b
+title: DYMO LetraTag 200B
+description: Print 12 mm labels on the DYMO LetraTag 200B over Bluetooth from iPhone, iPad, or Mac, with the tape limits, materials, and printer messages to expect.
+sidebar_position: 4
+keywords:
+  - ivrato
+  - dymo letratag 200b
+  - label printer
+  - 12 mm tape
+  - bluetooth
+tags:
+  - devices
+  - printers
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Print black-and-white labels on 12 mm tape from iPhone, iPad, or Mac with the DYMO LetraTag 200B, connected over Bluetooth.
+
+## Status
+
+- The LetraTag works in current development builds on iPhone, iPad, and Mac.
+- The project hasn't assigned it a <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">support state</Terminology> yet, so it isn't <Terminology title="A verified model enabled in a production release" to="/docs/reference/terminology#supported-device">Supported</Terminology>.
+- The Android app in development can find the printer and check its Bluetooth connection, but it can't print.
+
+## Add the LetraTag
+
+1. Turn on the printer and keep it near your iPhone, iPad, or Mac.
+2. Open **Devices**, choose **Pair a Device**, and wait for "DYMO LetraTag 200B" to appear.
+3. Check its <Terminology title="Hardware address that tells Bluetooth units apart" to="/docs/reference/terminology#mac-address">MAC address</Terminology>, then choose **Add Device**.
+
+Ivrato finds the printer by its Bluetooth name, which contains "Letratag", or by the printer's Bluetooth service. It reads the <Terminology title="Hardware address that tells Bluetooth units apart" to="/docs/reference/terminology#mac-address">MAC address</Terminology> from the end of that name.
+
+## Print a Label
+
+1. Make a label in **Create**, or open a saved design.
+2. Choose **Print**, then pick the LetraTag under **Printer**.
+3. Under **Output**, choose **12 mm continuous label**, which shows its <Terminology title="Label length chosen from content within set limits" to="/docs/reference/terminology#automatic-length">automatic length</Terminology> range in millimeters.
+4. Choose a **Material** that matches your tape, check the preview, and choose **Print Design**.
+
+The LetraTag prints in black only, so Print Preview shows your design as black on white.
+
+## Tape and Print Limits
+
+| Property                                                                                                                                              | Value                                                                                                                                                                                       |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Tape width                                                                                                                                            | 12 mm                                                                                                                                                                                       |
+| Resolution                                                                                                                                            | 160 <Terminology title="Dots per inch, a print or scan resolution" to="/docs/reference/terminology#dpi">dpi</Terminology>                                                                   |
+| <Terminology title="The part of the media that can receive print" to="/docs/reference/terminology#printable-area">Printable area</Terminology> height | 4.7625 mm band across the tape                                                                                                                                                              |
+| Printed length                                                                                                                                        | 15.875 mm to about 50.6 mm, set by <Terminology title="Label length chosen from content within set limits" to="/docs/reference/terminology#automatic-length">automatic length</Terminology> |
+| Margin at each end                                                                                                                                    | 9 mm                                                                                                                                                                                        |
+| <Terminology title="Full length of the finished label, margins included" to="/docs/reference/terminology#cut-length">Cut length</Terminology>         | 33.875 mm to about 68.6 mm                                                                                                                                                                  |
+| Color                                                                                                                                                 | Black only                                                                                                                                                                                  |
+
+Ivrato sizes each label to fit its content within these limits, so short text prints the shortest label. There are no custom size fields.
+
+## Materials
+
+**Material** sets the tape color shown in the preview: White paper, the default, or White plastic, Clear plastic, Yellow plastic, Red plastic, Green plastic, Blue plastic, Silver metallic, or White iron-on. Ivrato doesn't send the material to the printer, so it changes only the preview.
+
+## Alignment Notice
+
+Print Preview shows the <Terminology title="Placement tolerance note shown under the preview" to="/docs/reference/terminology#alignment-notice">alignment notice</Terminology> "Print placement may vary slightly from the preview." Ivrato doesn't shift the preview to match one printer, so the printed band can sit slightly off from where the preview shows it.
+
+## Printer Messages
+
+| Message                                                              | What it means                                            |
+|----------------------------------------------------------------------|----------------------------------------------------------|
+| "The LetraTag batteries are too low to print."                       | The printer reported low batteries.                      |
+| "Insert a LetraTag cassette and try again."                          | The printer reported no tape cassette.                   |
+| "The LetraTag cancelled the print job."                              | The printer cancelled the job.                           |
+| "The LetraTag did not respond in time."                              | No final reply arrived within 30 seconds.                |
+| "Allow Ivrato to use Bluetooth in System Settings."                  | Ivrato doesn't have Bluetooth permission.                |
+| "Bluetooth is unavailable. Turn it on and keep the LetraTag nearby." | Bluetooth is off or can't be used.                       |
+| "Ivrato could not connect to the LetraTag."                          | The connection to the printer failed.                    |
+| "The LetraTag rejected the print job with status" and a number       | The printer replied with a status Ivrato doesn't accept. |
+
+## Known Limitations
+
+- The printer reports battery and cassette problems only in its reply to a print job, so Ivrato can't show battery or tape levels before you print.
+- After the 30-second timeout, a label may still have printed, so it's recommended to check the printer before you print again.
+- There's no control to cancel a print once it starts.
+
+## How It Works
+
+:::info
+Ivrato converts each design into black dots, using a dither pattern for gray areas, and Print Preview shows that <Terminology title="Device-ready image that's previewed, printed, and saved" to="/docs/reference/terminology#prepared-output">prepared output</Terminology>. The printer receives the same dots, and Library saves them as the print's image.
+:::
+
+## Related
+
+- [Print Preview](/docs/printing/print-preview)
+- [Pair a Device](/docs/devices/pair-a-device)
+- [Device Compatibility](/docs/devices/compatibility)

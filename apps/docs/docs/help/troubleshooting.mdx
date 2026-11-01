@@ -1,0 +1,82 @@
+---
+id: troubleshooting
+title: Troubleshooting
+description: Fix common Ivrato problems with Bluetooth printers, USB scanners, device status, scans, prints, iCloud sync, and archive imports, starting from the symptom.
+sidebar_position: 1
+keywords:
+  - ivrato
+  - troubleshooting
+  - printer not found
+  - scanner not found
+  - import errors
+tags:
+  - help
+  - troubleshooting
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Find the symptom you see and work through its fixes, from devices that don't appear to Library changes that don't reach another device.
+
+## A Bluetooth Printer Doesn't Appear
+
+- Check the model and platform on [Device Compatibility](/docs/devices/compatibility).
+- Turn the printer off and on, and keep it near your iPhone, iPad, or Mac.
+- If you declined the Bluetooth request, allow Bluetooth for Ivrato in your system settings. The message "Allow Ivrato to use Bluetooth in System Settings." means Ivrato doesn't have permission.
+- In **Pair a Device**, choose **Search Again**, or choose **Refresh Devices** on Home or in the Mac toolbar.
+- Read **Discovery issues** at the bottom of **Pair a Device**, which lists the errors found while searching.
+
+<Terminology title="Adding a device to Ivrato's saved device list" to="/docs/reference/terminology#pairing">Pairing</Terminology> the printer in the system Bluetooth settings doesn't help, because <Terminology title="Adding a device to Ivrato's saved device list" to="/docs/reference/terminology#pairing">pairing</Terminology> happens inside Ivrato.
+
+## A USB Scanner Doesn't Appear on Mac
+
+- The Mac app lists only the Plustek ePhoto Z300 M21U, with <Terminology title="Vendor and product numbers that identify a USB model" to="/docs/reference/terminology#usb-id">USB ID</Terminology> `07B3:143D`, and it hides the M11U.
+- Quit Plustek's own software, because only one app can use the scanner at a time.
+- Disconnect and reconnect the scanner, then choose **Search Again** in **Pair a Device**.
+- After a move to another USB port, the scanner appears as a new device, so forget the old entry and add the scanner again.
+
+## A Saved Device Shows Unavailable
+
+- "Unavailable" means Ivrato didn't find the device in its latest search, so turn the device on, bring it closer, or reconnect it.
+- <Terminology title="Automatic recheck of saved devices while Ivrato is open" to="/docs/reference/terminology#periodic-discovery">Periodic discovery</Terminology> rechecks saved hardware while Ivrato is open, so the status usually updates on its own. **Refresh Devices** searches right away.
+- For the Plustek ePhoto Z300, "Preparing" means Ivrato is still starting the scanner, and "Needs attention" means Ivrato couldn't start or check it. The scanner's details show the reason.
+
+## A Scan Never Starts or Stops Early
+
+- With the Plustek ePhoto Z300, start with the feeder empty and insert the photo after you choose **Start Scan**.
+- Insert the photo within 60 seconds, or the scan stops with "Insert a photo into the Plustek ePhoto Z300 before scanning."
+- Keep the scanner connected until review opens.
+- A scan that fails turns <Terminology title="Starts the next scan after each review" to="/docs/reference/terminology#automatic-scanning">automatic scanning</Terminology> off, so turn it on again to continue a stack.
+
+## A Scan Is Skewed or Has Wrong Colors
+
+- For a skewed photo, match the four corners in review, and the <Terminology title="Four-corner crop that also straightens skew" to="/docs/reference/terminology#perspective-crop">perspective crop</Terminology> straightens it when Ivrato saves.
+- For streaks or a color cast, keep in mind that Ivrato uses the <Terminology title="Calibration data stored in the scanner itself" to="/docs/reference/terminology#manufacturer-calibration">manufacturer calibration</Terminology> stored in the scanner. To <Terminology title="Scanner maintenance that measures the sensor with a sheet" to="/docs/reference/terminology#calibration">calibrate</Terminology> it again, quit Ivrato and use Plustek's software with the <Terminology title="Manufacturer sheet used only for scanner calibration" to="/docs/reference/terminology#calibration-sheet">calibration sheet</Terminology>.
+
+## The Print Differs from the Preview
+
+- **Material** changes only the preview, so check that it matches the tape in the printer.
+- Read the <Terminology title="Placement tolerance note shown under the preview" to="/docs/reference/terminology#alignment-notice">alignment notice</Terminology>, which reads "Print placement may vary slightly from the preview." for the LetraTag.
+- Check that you chose the right **Output**, because switching outputs redraws the preview without a warning.
+- On a black-and-white printer, colors and grays print as black dots by design.
+
+## A Print Has an Uncertain Result
+
+- "The LetraTag did not respond in time." appears when no final reply arrives within 30 seconds. The label may still have printed, so it's recommended to check the printer before you print again.
+- Ivrato doesn't save a failed print to Library.
+
+## Library Changes Are Missing on Another Device
+
+- Check that **Sync Library with iCloud** is on in Settings on both devices, with the same iCloud account.
+- Open Ivrato on both devices, because it checks iCloud only while the app is open, and read the status message under the toggle.
+- When both devices changed the Library before checking iCloud, only the newest change survives, as [Newest Copy Wins](/docs/library/icloud-sync#newest-copy-wins) explains.
+
+## An Archive Won't Import
+
+- "This Ivrato archive uses unsupported format version" means this build can't read the file's format.
+- "The Ivrato archive contains an invalid file name" or "The Ivrato archive is missing required file data" means the file is damaged or incomplete, so export a new <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology>.
+- Items you already have are skipped, so an import of the same <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> can look like it did nothing.
+
+## Still Stuck
+
+See [Report a Problem](/docs/help/report-a-problem) for what to include in a bug report.

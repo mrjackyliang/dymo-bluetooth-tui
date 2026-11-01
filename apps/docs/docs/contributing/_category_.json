@@ -1,0 +1,10 @@
+{
+  "label": "Contributing",
+  "position": 9,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Understand the architecture, build every workspace from source, and see how hardware support is tested and recorded."
+  }
+}

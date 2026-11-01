@@ -1,0 +1,10 @@
+{
+  "label": "Reference",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Look up every setting in the app and the terms used throughout this documentation."
+  }
+}

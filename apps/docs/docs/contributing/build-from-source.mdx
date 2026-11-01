@@ -1,0 +1,140 @@
+---
+id: build-from-source
+title: Build from Source
+description: Install the tools and run the commands that build and check every Ivrato workspace, from the Apple app and Swift package to the Rust engine, Android, and docs.
+sidebar_position: 2
+keywords:
+  - ivrato
+  - build from source
+  - xcode
+  - xcodegen
+  - rustup
+  - android sdk
+tags:
+  - contributing
+  - build
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Build and check each Ivrato workspace from source with the same npm scripts the project uses.
+
+## Prerequisites
+
+- **Xcode** — With the iOS and macOS SDKs, since `apps/apple/project.yml` targets iOS 17 and macOS 14.
+- **XcodeGen** — Regenerates `Ivrato.xcodeproj` from `project.yml`.
+- **Node.js and npm** — Node.js 22 or 24, and npm 11.18.0, as the root `package.json` declares.
+- **rustup** — Every <Terminology title="Portable Rust rules shared with the apps through UniFFI" to="/docs/reference/terminology#ivrato-engine">Ivrato Engine</Terminology> command runs through rustup, which reads the toolchain and targets from `rust-toolchain.toml`.
+- **Android tools** — The Android SDK, found through `ANDROID_HOME` or `ANDROID_SDK_ROOT`, plus JDK 17 and Google's `android` command-line tool.
+
+## Install Dependencies
+
+```bash
+# Run from the repository root.
+npm install
+```
+
+The `postinstall` step runs `scripts/link-nova.mjs`, which links the `@cbnventures` packages when they're linked globally and skips otherwise.
+
+## Apple App
+
+```bash
+# Regenerate Ivrato.xcodeproj after you change project.yml.
+npm run dev --workspace ivrato-app-apple
+
+# Run the tests, then build for iOS Simulator and for macOS.
+npm run check --workspace ivrato-app-apple
+
+# Build the signed Mac app, launch it, and confirm only one copy runs.
+npm run launch:macos --workspace ivrato-app-apple
+```
+
+`apps/apple/scripts/xcode-test.sh` runs the test plans directly.
+
+| Flag                     | Description                                                               |
+|--------------------------|---------------------------------------------------------------------------|
+| `-l, --list`             | List available simulators and attached devices.                           |
+| `-s, --simulator [NAME]` | Run on a simulator, preferring a booted iPhone.                           |
+| `-m, --macos`            | Build for macOS, and add `--test-on-host` to run the macOS tests.         |
+| `-d, --device UDID`      | Run on an attached device, selected by identifier or by part of its name. |
+| `-p, --plan PLAN`        | Choose `Ivrato-Unit`, `Ivrato-MacOS-Unit`, or `Ivrato-Screenshots`.       |
+| `-t, --test NAME`        | Run one test.                                                             |
+| `--build-only`           | Build without running tests.                                              |
+| `-v, --verbose`          | Stream the full `xcodebuild` output.                                      |
+
+Running the macOS tests on the host needs Developer Tools access, which `sudo DevToolsSecurity -enable` turns on.
+
+`apps/apple/scripts/xcode-build.sh ios` or `macos` builds a Debug app with `-allowProvisioningUpdates` and verifies its code signature.
+
+:::warning
+The macOS build in `xcode-build.sh` requires the bundle identifier `io.cbnventures.ivrato` and the development team `Y58J7FNYVC`, so it fails when you sign with another team.
+:::
+
+## Shared Swift Package
+
+```bash
+# Runs swift test with a scratch path under build/swiftpm.
+npm run check --workspace ivrato-package-core
+```
+
+## Rust Engine
+
+```bash
+# Check formatting, run Clippy, cross-check for iOS and Android, and run the tests.
+npm run check --workspace ivrato-package-engine
+
+# Build the release libraries.
+npm run build --workspace ivrato-package-engine
+
+# Generate Kotlin and Swift bindings in build/ivrato-engine-bindings.
+npm run bindings --workspace ivrato-package-engine
+```
+
+Binding generation reads the built `.dylib`, so it needs a macOS host.
+
+## Android App
+
+```bash
+# Lint and test the scripts, then lint and unit-test the Android code.
+npm run check --workspace ivrato-app-android
+
+# Build a debug APK.
+npm run build:debug --workspace ivrato-app-android
+
+# Build the debug app and run it with Google's android tool.
+npm run dev --workspace ivrato-app-android
+```
+
+The app uses the Gradle 9.1.0 wrapper, with a minimum SDK of 24 and a target and compile SDK of 36.
+
+## Documentation Site
+
+```bash
+# Start the local docs server on port 3000.
+npm run dev --workspace ivrato-docs
+
+# Lint, type-check, and run the docs test suites.
+npm run check --workspace ivrato-docs
+
+# Build the static site into apps/docs/build.
+npm run build --workspace ivrato-docs
+```
+
+The docs tests check frontmatter, internal links, table formatting, `Terminology` links, type declarations, and the `.env` files.
+
+## Verify Everything
+
+```bash
+# Run every workspace's checks, then the root lint, type checks, and tests.
+npm run check
+```
+
+:::info
+The publish workflow, `.github/workflows/nova-publish-project.yml`, runs the root `npm run check` on `ubuntu-latest` before it builds and deploys the docs site. That check includes the Apple, Swift package, and Android workspaces.
+:::
+
+## Related
+
+- [Architecture](/docs/contributing/architecture)
+- [Portable Engine](/docs/contributing/portable-engine)
+- [Hardware Qualification](/docs/contributing/hardware-qualification)

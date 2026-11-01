@@ -1,0 +1,29 @@
+{
+  "configurations" : [
+    {
+      "id" : "00000000-0000-0000-0000-000000000003",
+      "name" : "Screenshots",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Ivrato.xcodeproj",
+      "identifier" : "84C924383A5ACDDDA44AA862",
+      "name" : "Ivrato"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:Ivrato.xcodeproj",
+        "identifier" : "842F00CEE02FA0F97143F7DB",
+        "name" : "IvratoUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

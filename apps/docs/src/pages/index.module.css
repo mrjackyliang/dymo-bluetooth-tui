@@ -1,0 +1,545 @@
+/**
+ * ============================
+ * Hero
+ * ============================
+ */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(120deg, color-mix(in srgb, var(--nova-color-primary-500) 7%, transparent), transparent 46%),
+    linear-gradient(300deg, color-mix(in srgb, var(--nova-color-secondary-500) 9%, transparent), transparent 48%);
+}
+
+.hero-glow {
+  position: absolute;
+  width: 34rem;
+  height: 34rem;
+  right: -12rem;
+  top: -18rem;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--nova-color-secondary-400) 18%, transparent);
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.hero-inner {
+  position: relative;
+  display: grid;
+  gap: clamp(2.5rem, 7vw, 6rem);
+  width: 100%;
+  max-width: var(--nova-grid-container-max);
+  margin-inline: auto;
+  padding: clamp(3.75rem, 9vw, 7.5rem) var(--nova-grid-padding);
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 45rem;
+  margin-inline: auto;
+}
+
+.hero-copy :global(.nova-hero-eyebrow),
+.hero-copy :global(.nova-hero-heading),
+.hero-copy :global(.nova-hero-tagline),
+.hero-copy :global(.nova-hero-actions) {
+  margin-inline: 0;
+  text-align: center;
+}
+
+.promise-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.promise-row span {
+  padding: 0.4rem 0.7rem;
+  font-family: var(--nova-font-code);
+  font-size: 0.675rem;
+  font-weight: 700;
+  color: var(--nova-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: color-mix(in srgb, var(--nova-color-surface-raised) 82%, transparent);
+  border: 1px solid var(--nova-color-border);
+  border-radius: 999px;
+}
+
+/**
+ * ============================
+ * Studio Preview
+ * ============================
+ */
+
+.studio-window {
+  min-width: 0;
+  color: var(--nova-color-text);
+  background: color-mix(in srgb, var(--nova-color-surface-raised) 94%, transparent);
+  border: 1px solid color-mix(in srgb, var(--nova-color-primary-500) 22%, var(--nova-color-border));
+  border-radius: calc(var(--nova-shape-radius) * 1.75);
+  box-shadow: 0 32px 85px rgb(55 31 22 / 16%);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.studio-window:hover {
+  box-shadow: 0 38px 92px rgb(55 31 22 / 22%);
+  transform: translateY(-4px);
+}
+
+.studio-toolbar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--nova-color-border);
+}
+
+.studio-toolbar > strong {
+  font-family: var(--nova-font-display);
+  font-size: 0.82rem;
+}
+
+.studio-toolbar > span {
+  justify-self: end;
+  font-family: var(--nova-font-code);
+  font-size: 0.6rem;
+  color: var(--nova-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.window-markers {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.window-markers i {
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--nova-color-border);
+  border-radius: 50%;
+}
+
+.window-markers i:first-child {
+  background: var(--nova-color-primary-400);
+}
+
+.window-markers i:nth-child(2) {
+  background: var(--nova-color-secondary-400);
+}
+
+.studio-body {
+  display: grid;
+  min-height: 23rem;
+}
+
+.device-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1rem;
+  background: color-mix(in srgb, var(--nova-color-surface) 72%, transparent);
+  border-bottom: 1px solid var(--nova-color-border);
+}
+
+.device-rail > small {
+  margin: 0.2rem 0.15rem 0.35rem;
+  font-family: var(--nova-font-code);
+  font-size: 0.58rem;
+  font-weight: 700;
+  color: var(--nova-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.device-chip {
+  display: grid;
+  grid-template-columns: 2.35rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.65rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--nova-shape-radius);
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.device-chip:hover {
+  background: var(--nova-color-surface-raised);
+  border-color: var(--nova-color-border);
+  transform: translateX(3px);
+}
+
+.device-chip > b {
+  display: grid;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  font-family: var(--nova-font-code);
+  font-size: 0.62rem;
+  color: var(--nova-color-primary-700);
+  background: color-mix(in srgb, var(--nova-color-primary-500) 12%, transparent);
+  border-radius: calc(var(--nova-shape-radius) * 0.72);
+}
+
+.device-chip > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.device-chip strong {
+  overflow: hidden;
+  font-size: 0.78rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.device-chip small {
+  font-size: 0.65rem;
+  color: var(--nova-color-text-muted);
+}
+
+.device-chip > i {
+  width: 0.45rem;
+  height: 0.45rem;
+  background: var(--nova-color-border);
+  border-radius: 50%;
+}
+
+.device-chip-active {
+  background: color-mix(in srgb, var(--nova-color-primary-500) 9%, var(--nova-color-surface-raised));
+  border-color: color-mix(in srgb, var(--nova-color-primary-500) 28%, var(--nova-color-border));
+}
+
+.device-chip-active > i {
+  background: var(--nova-color-primary-500);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--nova-color-primary-500) 13%, transparent);
+}
+
+.output-stage {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background:
+    radial-gradient(circle at 84% 12%, color-mix(in srgb, var(--nova-color-secondary-500) 16%, transparent), transparent 32%),
+    var(--nova-color-surface-raised);
+}
+
+.stage-heading,
+.stage-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.stage-heading > span {
+  display: flex;
+  flex-direction: column;
+}
+
+.stage-heading small,
+.stage-footer span {
+  font-family: var(--nova-font-code);
+  font-size: 0.58rem;
+  color: var(--nova-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.stage-heading strong,
+.stage-footer strong {
+  font-size: 0.78rem;
+}
+
+.stage-heading em {
+  padding: 0.32rem 0.55rem;
+  font-family: var(--nova-font-code);
+  font-size: 0.58rem;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--nova-color-secondary-700);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: color-mix(in srgb, var(--nova-color-secondary-500) 13%, transparent);
+  border-radius: 999px;
+}
+
+.label-preview {
+  display: grid;
+  grid-template-columns: 1fr minmax(8rem, 2fr) 1fr;
+  align-items: stretch;
+  min-height: 5.5rem;
+  overflow: hidden;
+  color: #26211c;
+  background: #f6f0df;
+  border: 1px solid #d9cdb4;
+  border-radius: 0.45rem;
+  box-shadow: 0 14px 30px rgb(59 41 23 / 12%);
+}
+
+.label-preview strong {
+  display: grid;
+  place-items: center;
+  padding: 0.75rem;
+  font-family: var(--nova-font-code);
+  font-size: clamp(0.78rem, 2.4vw, 1.08rem);
+  letter-spacing: 0.1em;
+  border-inline: 1px dashed #a69b83;
+}
+
+.label-margin {
+  background: linear-gradient(135deg, rgb(255 255 255 / 28%), transparent);
+}
+
+.gallery-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.gallery-photo,
+.gallery-label,
+.gallery-empty {
+  min-height: 4rem;
+  overflow: hidden;
+  border: 1px solid var(--nova-color-border);
+  border-radius: calc(var(--nova-shape-radius) * 0.72);
+}
+
+.gallery-photo {
+  position: relative;
+  background: #dc9d68;
+}
+
+.gallery-photo span {
+  position: absolute;
+  inset: 43% -10% -20% 38%;
+  background: #6b3f2a;
+  transform: rotate(35deg);
+}
+
+.gallery-photo i {
+  position: absolute;
+  width: 0.8rem;
+  height: 0.8rem;
+  right: 0.6rem;
+  top: 0.55rem;
+  background: #f7cc72;
+  border-radius: 50%;
+}
+
+.gallery-label {
+  display: grid;
+  place-items: center;
+  font-family: var(--nova-font-code);
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #f8f3e9;
+  letter-spacing: 0.08em;
+  background: #403936;
+}
+
+.gallery-empty {
+  background: color-mix(in srgb, var(--nova-color-surface) 74%, transparent);
+  border-style: dashed;
+}
+
+/**
+ * ============================
+ * Workflow Routes
+ * ============================
+ */
+
+.route-section {
+  padding: clamp(4rem, 8vw, 7rem) var(--nova-grid-padding);
+}
+
+.route-inner {
+  max-width: var(--nova-grid-container-max);
+  margin-inline: auto;
+}
+
+.section-heading {
+  max-width: 45rem;
+  margin-bottom: 2rem;
+}
+
+.section-heading > span {
+  font-family: var(--nova-font-code);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--nova-color-primary-600);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.section-heading h2 {
+  margin: 0.55rem 0 0.75rem;
+}
+
+.section-heading p {
+  margin: 0;
+  color: var(--nova-color-text-muted);
+}
+
+.route-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.route-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 17rem;
+  padding: 1.35rem;
+  color: var(--nova-color-text);
+  text-decoration: none;
+  background: var(--nova-color-surface-raised);
+  border: 1px solid var(--nova-color-border);
+  border-radius: calc(var(--nova-shape-radius) * 1.35);
+  transition: border-color 170ms ease, box-shadow 170ms ease, transform 170ms ease;
+}
+
+.route-card:hover {
+  color: var(--nova-color-text);
+  text-decoration: none;
+  border-color: color-mix(in srgb, var(--nova-color-primary-500) 45%, var(--nova-color-border));
+  box-shadow: 0 18px 45px rgb(55 31 22 / 10%);
+  transform: translateY(-4px);
+}
+
+.route-card-premium {
+  background:
+    linear-gradient(145deg, color-mix(in srgb, var(--nova-color-secondary-500) 10%, transparent), transparent 52%),
+    var(--nova-color-surface-raised);
+}
+
+.route-number {
+  margin-bottom: auto;
+  font-family: var(--nova-font-code);
+  font-size: 2rem;
+  font-weight: 800;
+  color: color-mix(in srgb, var(--nova-color-primary-500) 28%, var(--nova-color-text));
+}
+
+.route-card > small {
+  width: fit-content;
+  margin: 1.25rem 0 0.5rem;
+  padding: 0.28rem 0.5rem;
+  font-family: var(--nova-font-code);
+  font-size: 0.58rem;
+  font-weight: 800;
+  color: var(--nova-color-primary-700);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: color-mix(in srgb, var(--nova-color-primary-500) 11%, transparent);
+  border-radius: 999px;
+}
+
+.route-card > strong {
+  font-family: var(--nova-font-display);
+  font-size: 1.25rem;
+}
+
+.route-card > p {
+  flex: 1;
+  margin: 0.55rem 0 1.25rem;
+  font-size: 0.9rem;
+  color: var(--nova-color-text-muted);
+}
+
+.route-card > b {
+  font-size: 0.78rem;
+  color: var(--nova-color-primary-600);
+}
+
+/**
+ * ============================
+ * Dark Mode and Responsive
+ * ============================
+ */
+
+:global([data-theme='dark']) .device-chip > b,
+:global([data-theme='dark']) .section-heading > span,
+:global([data-theme='dark']) .route-card > small,
+:global([data-theme='dark']) .route-card > b {
+  color: var(--nova-color-primary-300);
+}
+
+:global([data-theme='dark']) .stage-heading em {
+  color: var(--nova-color-secondary-300);
+}
+
+@media (min-width: 720px) {
+  .studio-body {
+    grid-template-columns: minmax(10.5rem, 0.72fr) minmax(17rem, 1.28fr);
+  }
+
+  .device-rail {
+    border-right: 1px solid var(--nova-color-border);
+    border-bottom: 0;
+  }
+
+  .route-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 0.9fr) minmax(34rem, 1.1fr);
+    align-items: center;
+  }
+
+  .hero-copy {
+    align-items: flex-start;
+  }
+
+  .hero-copy :global(.nova-hero-eyebrow),
+  .hero-copy :global(.nova-hero-heading),
+  .hero-copy :global(.nova-hero-tagline),
+  .hero-copy :global(.nova-hero-actions) {
+    text-align: left;
+  }
+
+  .promise-row {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .studio-toolbar > span {
+    display: none;
+  }
+
+  .studio-toolbar {
+    grid-template-columns: 1fr auto;
+  }
+
+  .label-preview {
+    grid-template-columns: 0.55fr minmax(7rem, 2fr) 0.55fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-window,
+  .device-chip,
+  .route-card {
+    transition: none;
+  }
+}

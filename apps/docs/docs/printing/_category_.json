@@ -1,0 +1,10 @@
+{
+  "label": "Printing",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Print an image, design labels in the editor, and choose the printer, output size, and material in Print Preview."
+  }
+}

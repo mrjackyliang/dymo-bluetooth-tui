@@ -1,0 +1,94 @@
+---
+id: icloud-sync
+title: iCloud Sync
+description: Understand how Ivrato keeps a private iCloud copy of your whole Library, why a newer copy replaces the Library on this device, and how to turn it off.
+sidebar_position: 2
+keywords:
+  - ivrato
+  - icloud sync
+  - cloudkit
+  - private database
+  - multiple devices
+tags:
+  - library
+  - icloud
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Keep a private copy of your whole Library in iCloud so you can use the same Library on your other Apple devices.
+
+## How It Works
+
+<Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> stores one snapshot of your whole Library in your private iCloud database, through Apple's <Terminology title="Apple's iCloud database service, used for Library sync" to="/docs/reference/terminology#cloudkit">CloudKit</Terminology>.
+
+- It's on by default.
+- It runs when Ivrato opens, after each change you make, and when you turn it on.
+- Each run compares the time of the iCloud copy with the time of your last change on this device, and the newer copy wins.
+
+Saving, renaming, or deleting work, printing, saving a scan or an <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology>, and importing an <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> all count as changes.
+
+## Newest Copy Wins
+
+:::danger
+When the iCloud copy is newer than this device's last change, Ivrato replaces this device's whole Library with it, including designs, prints, and scans. Anything on this device that isn't in the iCloud copy is deleted.
+:::
+
+- When you change the Library on two devices before each one checks iCloud, only the device with the newest change keeps its work. The other device loses its changes the next time it checks.
+- On a device that already has work, the first check against a newer iCloud copy replaces that work.
+
+:::tip
+To combine the work from two devices, turn off <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> on both, export an <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> on one, and import it on the other. Importing adds to the Library instead of replacing it, so the combined Library becomes the newest copy when you turn <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> back on.
+:::
+
+## Turn It On or Off
+
+1. Open **Settings**.
+2. Under **iCloud**, switch **Sync Library with iCloud** on or off.
+
+When <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> is on, the caption reads "Ivrato keeps a private Library snapshot in your iCloud container." When it's off, the caption reads "Your Library stays on this device until you turn sync on again."
+
+Turning it off keeps your Library on this device, leaves the iCloud copy as it is, and stops automatic iCloud access. Turning it on checks iCloud right away.
+
+:::warning
+Turning <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> back on keeps only the newer of the two Libraries, so it's recommended to export an <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> first.
+:::
+
+## What Goes to iCloud and What Stays Local
+
+| Goes to iCloud                                                                                                                                                    | Stays on this device                                                                                                                              |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Designs and their images                                                                                                                                          | Your saved device list                                                                                                                            |
+| Prints, with their images and source designs                                                                                                                      | The list of <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> names |
+| Scans, <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copies</Terminology>, and review settings | The **Keep after review** choice                                                                                                                  |
+| Each scan's <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology>                       | The **Sync Library with iCloud** setting                                                                                                          |
+
+## Status Messages
+
+The latest message appears under the toggle in Settings.
+
+| Message                                                    | Meaning                                                          |
+|------------------------------------------------------------|------------------------------------------------------------------|
+| "Checking iCloud…"                                         | You just turned the toggle on, and Ivrato is checking iCloud.    |
+| "Saved to iCloud."                                         | This device's Library was newer, so Ivrato uploaded it.          |
+| "Synced from iCloud."                                      | The iCloud copy was newer, so it replaced this device's Library. |
+| "iCloud is up to date."                                    | Neither copy was newer, so nothing changed.                      |
+| "iCloud sync is off."                                      | The toggle is off.                                               |
+| "Sign in to iCloud to sync Ivrato across Apple devices."   | No iCloud account is available on this device.                   |
+| "iCloud sync is unavailable in this development build."    | On Mac, this build isn't signed with Ivrato's iCloud access.     |
+| "The iCloud Library snapshot is missing its archive file." | The iCloud record has no Library file in it.                     |
+
+## Requirements
+
+- An iCloud account signed in on each device, with the same account on every device that shares the Library.
+- Ivrato open, because it checks iCloud only while the app is open.
+
+## Remove the iCloud Copy
+
+Turning the toggle off doesn't delete the iCloud copy, and Ivrato has no control that deletes it.
+
+## Related
+
+- [Ivrato Archives](/docs/library/ivrato-archives)
+- [Settings](/docs/reference/settings)
+- [Troubleshooting](/docs/help/troubleshooting)

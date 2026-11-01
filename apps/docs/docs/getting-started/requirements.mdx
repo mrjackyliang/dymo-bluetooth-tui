@@ -1,0 +1,59 @@
+---
+id: requirements
+title: Requirements
+description: Check the Apple devices, system versions, hardware, and permissions Ivrato needs before you start, and see how the app keeps your data on your device.
+sidebar_position: 1
+keywords:
+  - ivrato
+  - requirements
+  - system versions
+  - permissions
+  - bluetooth
+tags:
+  - getting started
+  - requirements
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Check which devices, system versions, and permissions Ivrato needs before you open it for the first time.
+
+## Devices and System Versions
+
+- **iPhone and iPad** — iOS 17 or iPadOS 17, or later.
+- **Mac** — macOS 14 or later.
+- **Android** — An Android app is in development, but it can't print or scan yet. This documentation covers the Apple app.
+
+## Getting the App
+
+Ivrato is in development and isn't available in the App Store yet. Contributors can build it from source, as described in [Build from Source](/docs/contributing/build-from-source).
+
+## Hardware
+
+Ivrato works with the printers and scanners listed in [Device Compatibility](/docs/devices/compatibility). Without hardware, you can still explore the app with the <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology>, which simulate a printer and a scanner.
+
+- **DYMO LetraTag 200B** — A Bluetooth label printer that works with Ivrato on iPhone, iPad, and Mac.
+- **Plustek ePhoto Z300 (M21U)** — A USB photo scanner that works with Ivrato on Mac only.
+
+## Permissions
+
+- **Bluetooth** — The first time Ivrato searches for nearby devices, the system asks for Bluetooth access with the message "Connect to supported Bluetooth printers and scanners." Opening the app alone doesn't trigger the request.
+- **USB on Mac** — Ivrato doesn't ask for a separate USB permission, because the Mac app's <Terminology title="macOS rules that limit what an app can access" to="/docs/reference/terminology#app-sandbox">App Sandbox</Terminology> settings already include USB access.
+- **Files** — Ivrato opens only the files you choose, such as an image for a design or an <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> to import.
+- **iCloud** — <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> needs an iCloud account on the device. Without one, Ivrato shows "Sign in to iCloud to sync Ivrato across Apple devices." and keeps working on the device.
+
+## Your Data
+
+Ivrato is <Terminology title="Your work stays on your device by default" to="/docs/reference/terminology#local-first">local-first</Terminology>, so your designs, prints, scans, and saved devices live in app storage on the device. The app has no network code besides iCloud, and it includes no analytics or tracking.
+
+:::warning
+<Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> is on by default and keeps a copy of your Library in iCloud, and a newer iCloud copy replaces this device's whole Library. [iCloud Sync](/docs/library/icloud-sync) explains the behavior and how to turn it off.
+:::
+
+The [Privacy Policy](/privacy-policy/) covers what Ivrato stores and where.
+
+## Related
+
+- [First Steps](/docs/getting-started/first-steps)
+- [Platform Support](/docs/getting-started/platform-support)
+- [Device Compatibility](/docs/devices/compatibility)

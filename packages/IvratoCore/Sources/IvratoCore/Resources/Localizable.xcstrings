@@ -1,0 +1,3326 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "12 mm continuous label" : {
+      "comment" : "Print area name for 12 mm wide continuous label tape.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12-mm-Endlosetikett"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etiqueta continua de 12 mm"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12 mm 連続ラベル"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12 mm 连续标签"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12 mm 連續標籤"
+          }
+        }
+      }
+    },
+    "300 DPI" : {
+      "comment" : "Scan resolution option.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "300 DPI"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "300 DPI"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "300 DPI"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "300 DPI"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "300 DPI"
+          }
+        }
+      }
+    },
+    "600 DPI" : {
+      "comment" : "Scan resolution option.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "600 DPI"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "600 DPI"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "600 DPI"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "600 DPI"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "600 DPI"
+          }
+        }
+      }
+    },
+    "Allow Ivrato to use Bluetooth in System Settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erlaube Ivrato in den Systemeinstellungen, Bluetooth zu verwenden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permite que Ivrato use Bluetooth en Ajustes del Sistema."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「システム設定」で、Ivrato に Bluetooth の使用を許可してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请在“系统设置”中允许 Ivrato 使用蓝牙。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請在「系統設定」中允許 Ivrato 使用藍牙。"
+          }
+        }
+      }
+    },
+    "Blue plastic" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blauer Kunststoff"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plástico azul"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラスチック（青）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "蓝色塑料"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "藍色塑膠"
+          }
+        }
+      }
+    },
+    "Bluetooth is unavailable. Turn it on and keep the LetraTag nearby." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth ist nicht verfügbar. Schalte es ein und halte den LetraTag in der Nähe."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth no está disponible. Actívalo y mantén la LetraTag cerca."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth を利用できません。Bluetooth をオンにして、LetraTag を近くに置いてください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "蓝牙不可用。请开启蓝牙，并将 LetraTag 放在附近。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法使用藍牙。請開啟藍牙，並將 LetraTag 放在附近。"
+          }
+        }
+      }
+    },
+    "Canvas width and height must be between 1 and 1,000 mm." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Breite und Höhe der Leinwand müssen zwischen 1 und 1.000 mm liegen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El ancho y el alto del lienzo deben estar entre 1 y 1000 mm."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンバスの幅と高さは 1〜1,000 mm の範囲で指定してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画布宽度和高度必须介于 1 到 1,000 mm 之间。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "畫布的寬度和高度必須介於 1 到 1,000 mm 之間。"
+          }
+        }
+      }
+    },
+    "Choose an image with a supported file extension." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle ein Bild mit einer unterstützten Dateiendung aus."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige una imagen con una extensión de archivo compatible."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対応する拡張子の画像を選択してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请选择文件扩展名受支持的图像。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請選擇副檔名受支援的影像。"
+          }
+        }
+      }
+    },
+    "Clear plastic" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transparenter Kunststoff"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plástico transparente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラスチック（透明）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明塑料"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明塑膠"
+          }
+        }
+      }
+    },
+    "Demo label" : {
+      "comment" : "Print area name on the sample printer.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo-Etikett"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etiqueta de demostración"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デモ用ラベル"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "演示标签"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "示範標籤"
+          }
+        }
+      }
+    },
+    "Demo photo" : {
+      "comment" : "Print area name on the sample printer.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo-Foto"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto de demostración"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デモ用写真"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "演示照片"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "示範相片"
+          }
+        }
+      }
+    },
+    "Direct Plustek ePhoto Z300 USB access is available only on Mac." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direkter USB-Zugriff auf den Plustek ePhoto Z300 ist nur auf dem Mac verfügbar."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El acceso USB directo al Plustek ePhoto Z300 solo está disponible en el Mac."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 への USB 直接アクセスは、Mac でのみ利用できます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅 Mac 支持通过 USB 直接访问 Plustek ePhoto Z300。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只有在 Mac 上才能透過 USB 直接存取 Plustek ePhoto Z300。"
+          }
+        }
+      }
+    },
+    "Enter a name for this Library item." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib einen Namen für dieses Bibliotheksobjekt ein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce un nombre para este elemento de la biblioteca."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このライブラリ項目の名前を入力してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请为此图库项目输入名称。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請輸入這個圖庫項目的名稱。"
+          }
+        }
+      }
+    },
+    "Enter text before starting a print job." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib Text ein, bevor du einen Druckauftrag startest."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce un texto antes de iniciar un trabajo de impresión."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "印刷ジョブを開始する前に、テキストを入力してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开始打印作业前，请先输入文本。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始列印工作前，請先輸入文字。"
+          }
+        }
+      }
+    },
+    "Green plastic" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grüner Kunststoff"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plástico verde"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラスチック（緑）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "绿色塑料"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "綠色塑膠"
+          }
+        }
+      }
+    },
+    "Hardware variant" : {
+      "comment" : "Device detail label for the scanner's hardware revision.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hardwarevariante"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Variante de hardware"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハードウェアの種類"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "硬件版本"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "硬體版本"
+          }
+        }
+      }
+    },
+    "Insert a LetraTag cassette and try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setze eine LetraTag-Kassette ein und versuche es noch einmal."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserta una cinta LetraTag e inténtalo de nuevo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag カセットを挿入して、もう一度お試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请插入 LetraTag 标签盒，然后重试。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請裝入 LetraTag 標籤卡匣，然後再試一次。"
+          }
+        }
+      }
+    },
+    "Insert a photo into the Plustek ePhoto Z300 before scanning." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege vor dem Scannen ein Foto in den Plustek ePhoto Z300 ein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce una foto en el Plustek ePhoto Z300 antes de escanear."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキャンする前に、Plustek ePhoto Z300 に写真を挿入してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "扫描前，请先将照片放入 Plustek ePhoto Z300。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "掃描前，請先將相片放入 Plustek ePhoto Z300。"
+          }
+        }
+      }
+    },
+    "Ivrato could not connect to the LetraTag." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato konnte keine Verbindung zum LetraTag herstellen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato no pudo conectarse a la LetraTag."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato は LetraTag に接続できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 无法连接到 LetraTag。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 無法連線至 LetraTag。"
+          }
+        }
+      }
+    },
+    "Ivrato could not prepare the monochrome LetraTag image." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato konnte das monochrome LetraTag-Bild nicht vorbereiten."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato no pudo preparar la imagen monocroma para la LetraTag."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato は LetraTag 用のモノクロ画像を準備できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 无法准备 LetraTag 单色图像。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 無法準備 LetraTag 單色影像。"
+          }
+        }
+      }
+    },
+    "Ivrato could not receive print status from the LetraTag." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato konnte keinen Druckstatus vom LetraTag empfangen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato no pudo recibir el estado de impresión de la LetraTag."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato は LetraTag から印刷ステータスを受信できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 无法从 LetraTag 接收打印状态。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 無法從 LetraTag 接收列印狀態。"
+          }
+        }
+      }
+    },
+    "MAC address" : {
+      "comment" : "Device detail label for the printer's Bluetooth hardware address.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAC-Adresse"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dirección MAC"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAC アドレス"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAC 地址"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAC 位址"
+          }
+        }
+      }
+    },
+    "Print placement may vary slightly from the preview." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Platzierung im Druck kann leicht von der Vorschau abweichen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La posición de la impresión puede variar ligeramente respecto a la vista previa."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "印刷位置はプレビューと若干異なる場合があります。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "实际打印位置可能与预览略有不同。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "列印位置可能與預覽略有差異。"
+          }
+        }
+      }
+    },
+    "Red plastic" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roter Kunststoff"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plástico rojo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラスチック（赤）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "红色塑料"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "紅色塑膠"
+          }
+        }
+      }
+    },
+    "Review and adjust the detected photo edges before saving this scan." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfe und korrigiere die erkannten Fotoränder, bevor du diesen Scan speicherst."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa y ajusta los bordes detectados de la foto antes de guardar este escaneo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このスキャンを保存する前に、検出された写真の端を確認して調整してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "存储此扫描件前，请审阅并调整检测到的照片边缘。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存這份掃描前，請先檢閱並調整偵測到的相片邊緣。"
+          }
+        }
+      }
+    },
+    "Silver metallic" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Silber metallic"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metálico plateado"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メタリック（シルバー）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "银色金属"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "金屬銀"
+          }
+        }
+      }
+    },
+    "The Bluetooth connection cannot carry a LetraTag print job." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über diese Bluetooth-Verbindung kann kein LetraTag-Druckauftrag übertragen werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La conexión Bluetooth no puede transmitir un trabajo de impresión de LetraTag."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この Bluetooth 接続では LetraTag の印刷ジョブを送信できません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此蓝牙连接无法传输 LetraTag 打印作业。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這個藍牙連線無法傳送 LetraTag 列印工作。"
+          }
+        }
+      }
+    },
+    "The Ivrato archive contains an invalid file name: %@." : {
+      "comment" : "The placeholder is a file name read from the archive.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Ivrato-Archiv enthält einen ungültigen Dateinamen: %@."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El archivo de Ivrato contiene un nombre de archivo no válido: %@."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato アーカイブに無効なファイル名（%@）が含まれています。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 归档文件包含无效的文件名：%@。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 封存檔包含無效的檔案名稱：%@。"
+          }
+        }
+      }
+    },
+    "The Ivrato archive is missing required file data for %@." : {
+      "comment" : "The placeholder is a file name read from the archive.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Ivrato-Archiv fehlen erforderliche Dateidaten für %@."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Al archivo de Ivrato le faltan datos obligatorios del archivo %@."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato アーカイブに、%@ に必要なファイルデータがありません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 归档文件缺少 %@ 所需的文件数据。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ivrato 封存檔缺少 %@ 的必要檔案資料。"
+          }
+        }
+      }
+    },
+    "The LetraTag adapter is already handling another operation." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der LetraTag-Adapter führt bereits einen anderen Vorgang aus."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El adaptador de LetraTag ya está gestionando otra operación."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag アダプターは、すでに別の操作を処理しています。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 适配器正在处理另一项操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 配接器正在處理其他操作。"
+          }
+        }
+      }
+    },
+    "The LetraTag batteries are too low to print." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Batterien des LetraTag sind zum Drucken zu schwach."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las pilas de la LetraTag tienen muy poca carga para imprimir."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag のバッテリー残量が少ないため、印刷できません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 电池电量过低，无法打印。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 電池電量過低，無法列印。"
+          }
+        }
+      }
+    },
+    "The LetraTag cancelled the print job." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der LetraTag hat den Druckauftrag abgebrochen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La LetraTag canceló el trabajo de impresión."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag が印刷ジョブをキャンセルしました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 已取消打印作业。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 已取消列印工作。"
+          }
+        }
+      }
+    },
+    "The LetraTag did not respond in time." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der LetraTag hat nicht rechtzeitig reagiert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La LetraTag no respondió a tiempo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag が時間内に応答しませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 未及时响应。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 未及時回應。"
+          }
+        }
+      }
+    },
+    "The LetraTag preview must be exactly 100 by 30 pixels." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die LetraTag-Vorschau muss genau 100 × 30 Pixel groß sein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La vista previa de la LetraTag debe medir exactamente 100 por 30 píxeles."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag のプレビューは、ちょうど 100 × 30 ピクセルである必要があります。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 预览必须正好为 100 × 30 像素。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 預覽必須剛好是 100 × 30 像素。"
+          }
+        }
+      }
+    },
+    "The LetraTag rejected the print job with status %u." : {
+      "comment" : "The placeholder is the printer's numeric status code.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der LetraTag hat den Druckauftrag mit Status %u abgelehnt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La LetraTag rechazó el trabajo de impresión con el estado %u."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag が印刷ジョブを拒否しました（ステータス %u）。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 拒绝了打印作业，状态码：%u。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 拒絕了列印工作，狀態碼：%u。"
+          }
+        }
+      }
+    },
+    "The LetraTag requires a rendered label image." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der LetraTag benötigt ein gerendertes Etikettenbild."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La LetraTag necesita una imagen de etiqueta renderizada."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag には、レンダリングされたラベル画像が必要です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 需要已渲染的标签图像。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LetraTag 需要渲染後的標籤影像。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 M21U profile is invalid." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Profil für den Plustek ePhoto Z300 M21U ist ungültig."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El perfil del Plustek ePhoto Z300 M21U no es válido."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 M21U のプロファイルが無効です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 M21U 配置文件无效。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 M21U 設定檔無效。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 PNG could not be finalized." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das PNG des Plustek ePhoto Z300 konnte nicht fertiggestellt werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo finalizar el PNG del Plustek ePhoto Z300."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の PNG の書き込みを完了できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法完成 Plustek ePhoto Z300 PNG 文件的写入。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法完成 Plustek ePhoto Z300 的 PNG 檔。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 PNG destination could not be created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das PNG-Ziel für den Plustek ePhoto Z300 konnte nicht erstellt werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear el destino PNG del Plustek ePhoto Z300."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の PNG の出力先を作成できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建 Plustek ePhoto Z300 PNG 目标文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法建立 Plustek ePhoto Z300 的 PNG 輸出目標。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 USB connection is closed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die USB-Verbindung zum Plustek ePhoto Z300 ist geschlossen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La conexión USB del Plustek ePhoto Z300 está cerrada."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の USB 接続は閉じられています。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 USB 连接已关闭。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的 USB 連線已關閉。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 USB operation failed: %@" : {
+      "comment" : "The placeholder is a technical USB diagnostic that stays in English.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der USB-Vorgang des Plustek ePhoto Z300 ist fehlgeschlagen: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La operación USB del Plustek ePhoto Z300 falló: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の USB 操作に失敗しました：%@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 USB 操作失败：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的 USB 操作失敗：%@"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 USB timeout must be greater than zero." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das USB-Zeitlimit für den Plustek ePhoto Z300 muss größer als null sein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El tiempo de espera USB del Plustek ePhoto Z300 debe ser mayor que cero."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の USB タイムアウトは 0 より大きい値にする必要があります。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 USB 超时时间必须大于零。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的 USB 逾時值必須大於零。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 bulk request is invalid." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Bulk-Anfrage an den Plustek ePhoto Z300 ist ungültig."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La solicitud de transferencia masiva del Plustek ePhoto Z300 no es válida."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 のバルクリクエストが無効です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 批量传输请求无效。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的大量傳輸要求無效。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 calibration does not match the scan resolution." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Kalibrierung des Plustek ePhoto Z300 passt nicht zur Scanauflösung."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La calibración del Plustek ePhoto Z300 no coincide con la resolución de escaneo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の校正データがスキャン解像度と一致しません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 校准数据与扫描分辨率不匹配。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的校準資料與掃描解析度不符。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 calibration format %u is unsupported." : {
+      "comment" : "The placeholder is the calibration data format version number.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Kalibrierformat %u des Plustek ePhoto Z300 wird nicht unterstützt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El formato de calibración %u del Plustek ePhoto Z300 no es compatible."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の校正形式 %u には対応していません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不支持 Plustek ePhoto Z300 校准格式 %u。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不支援 Plustek ePhoto Z300 校準格式 %u。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 calibration header is incomplete." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Kalibrier-Header des Plustek ePhoto Z300 ist unvollständig."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La cabecera de calibración del Plustek ePhoto Z300 está incompleta."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の校正ヘッダーが不完全です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 校准标头不完整。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的校準標頭不完整。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 calibration sample count is invalid." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Anzahl der Kalibrierwerte des Plustek ePhoto Z300 ist ungültig."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El número de muestras de calibración del Plustek ePhoto Z300 no es válido."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の校正サンプル数が無効です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 校准样本数量无效。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的校準取樣數無效。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 calibration samples are incomplete." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Kalibrierwerte des Plustek ePhoto Z300 sind unvollständig."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las muestras de calibración del Plustek ePhoto Z300 están incompletas."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の校正サンプルが不完全です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 校准样本不完整。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的校準取樣不完整。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 calibration upload length is invalid." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Länge des Kalibrier-Uploads für den Plustek ePhoto Z300 ist ungültig."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La longitud de la carga de calibración del Plustek ePhoto Z300 no es válida."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の校正アップロードの長さが無効です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 校准上传长度无效。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的校準上傳長度無效。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 control request is invalid." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Steueranfrage an den Plustek ePhoto Z300 ist ungültig."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La solicitud de control del Plustek ePhoto Z300 no es válida."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 のコントロールリクエストが無効です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 控制请求无效。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的控制要求無效。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 controller did not finish its transfer." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Controller des Plustek ePhoto Z300 hat seine Übertragung nicht abgeschlossen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El controlador del Plustek ePhoto Z300 no terminó su transferencia."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 のコントローラーが転送を完了しませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 控制器未完成传输。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的控制器未完成傳輸。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 could not return to its idle state: %@" : {
+      "comment" : "The placeholder is the underlying error message.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 konnte nicht in den Ruhezustand zurückkehren: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 no pudo volver a su estado de reposo: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 をアイドル状態に戻せませんでした：%@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 无法恢复到空闲状态：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 無法回到閒置狀態：%@"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 did not begin feeding the photo." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 hat nicht begonnen, das Foto einzuziehen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 no empezó a introducir la foto."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 が写真の給紙を開始しませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 未开始送入照片。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 未開始送入相片。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 fed the photo but returned no usable image data." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 hat das Foto eingezogen, aber keine verwendbaren Bilddaten geliefert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 introdujo la foto, pero no devolvió datos de imagen utilizables."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 は写真を給紙しましたが、使用可能な画像データを返しませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 已送入照片，但未返回可用的图像数据。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 已送入相片，但未傳回可用的影像資料。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 image could not be created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Bild des Plustek ePhoto Z300 konnte nicht erstellt werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear la imagen del Plustek ePhoto Z300."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の画像を作成できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建 Plustek ePhoto Z300 图像。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法建立 Plustek ePhoto Z300 影像。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 is already in use or requires recovery." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 wird bereits verwendet oder muss wiederhergestellt werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 ya está en uso o necesita recuperarse."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 はすでに使用中か、復旧が必要です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 正在使用中或需要恢复。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 正在使用中，或需要復原。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 operation failed (%@) and cleanup also failed (%@)." : {
+      "comment" : "The placeholders are the operation error message and the cleanup error message.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Vorgang des Plustek ePhoto Z300 ist fehlgeschlagen (%1$@), ebenso die Bereinigung (%2$@)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The Plustek ePhoto Z300 operation failed (%1$@) and cleanup also failed (%2$@)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La operación del Plustek ePhoto Z300 falló (%1$@) y la limpieza también falló (%2$@)."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 の操作に失敗し（%1$@）、クリーンアップにも失敗しました（%2$@）。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 操作失败（%1$@），且清理也失败（%2$@）。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 操作失敗（%1$@），清理作業也失敗（%2$@）。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 returned %lld of %lld image bytes." : {
+      "comment" : "The placeholders are the received and expected byte counts.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 hat %1$lld von %2$lld Bytes an Bilddaten geliefert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The Plustek ePhoto Z300 returned %1$lld of %2$lld image bytes."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 devolvió %1$lld de %2$lld bytes de imagen."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 から返された画像データは、%2$lld バイト中 %1$lld バイトでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 返回了 %1$lld 字节的图像数据，应为 %2$lld 字节。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 只傳回了 %2$lld 個影像位元組中的 %1$lld 個。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 returned an invalid document sensor response." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 hat eine ungültige Antwort des Dokumentsensors geliefert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 devolvió una respuesta no válida del sensor de documentos."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 から無効な原稿センサーの応答が返されました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 返回了无效的文档传感器响应。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 傳回了無效的文件感應器回應。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 returned an invalid scan status." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 hat einen ungültigen Scanstatus geliefert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 devolvió un estado de escaneo no válido."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 から無効なスキャンステータスが返されました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 返回了无效的扫描状态。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 傳回了無效的掃描狀態。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 returned inconsistent image geometry." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 hat eine inkonsistente Bildgeometrie geliefert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 devolvió una geometría de imagen incoherente."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 から整合性のない画像ジオメトリが返されました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 返回的图像几何信息不一致。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 傳回的影像幾何資訊不一致。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 scan completed, but its stop sequence failed: %@" : {
+      "comment" : "The placeholder is the underlying error message.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Scan des Plustek ePhoto Z300 wurde abgeschlossen, aber die Stoppsequenz ist fehlgeschlagen: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El escaneo del Plustek ePhoto Z300 se completó, pero su secuencia de parada falló: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 のスキャンは完了しましたが、停止シーケンスに失敗しました：%@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 扫描已完成，但停止序列失败：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 掃描已完成，但停止程序失敗：%@"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 scan ended before its trailing edge cleared." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Scan des Plustek ePhoto Z300 endete, bevor die Hinterkante des Fotos durchgelaufen war."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El escaneo del Plustek ePhoto Z300 terminó antes de que pasara el borde final de la foto."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 のスキャンが、写真の後端が通過する前に終了しました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 扫描在照片尾端完全送出前就已结束。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 在相片尾端完全送出前就結束了掃描。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 scan exceeded its verified maximum length." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Scan des Plustek ePhoto Z300 hat die geprüfte Maximallänge überschritten."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El escaneo del Plustek ePhoto Z300 superó su longitud máxima verificada."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 のスキャンが、検証済みの最大長を超えました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 扫描超出了经验证的最大长度。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 的掃描長度超過已驗證的上限。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 scan failed (%@) and its stop sequence also failed (%@)." : {
+      "comment" : "The placeholders are the scan error message and the stop sequence error message.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Scan des Plustek ePhoto Z300 ist fehlgeschlagen (%1$@), ebenso die Stoppsequenz (%2$@)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The Plustek ePhoto Z300 scan failed (%1$@) and its stop sequence also failed (%2$@)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El escaneo del Plustek ePhoto Z300 falló (%1$@) y su secuencia de parada también falló (%2$@)."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 のスキャンに失敗し（%1$@）、停止シーケンスにも失敗しました（%2$@）。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 扫描失败（%1$@），且停止序列也失败（%2$@）。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 掃描失敗（%1$@），停止程序也失敗（%2$@）。"
+          }
+        }
+      }
+    },
+    "The Plustek ePhoto Z300 transferred %lld of %lld expected bytes." : {
+      "comment" : "The placeholders are the transferred and expected byte counts.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plustek ePhoto Z300 hat %1$lld von %2$lld erwarteten Bytes übertragen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The Plustek ePhoto Z300 transferred %1$lld of %2$lld expected bytes."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 transfirió %1$lld de %2$lld bytes esperados."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 が転送したのは、予定していた %2$lld バイト中 %1$lld バイトでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 传输了 %1$lld 字节，应为 %2$lld 字节。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plustek ePhoto Z300 只傳輸了預期 %2$lld 個位元組中的 %1$lld 個。"
+          }
+        }
+      }
+    },
+    "The connected LetraTag did not expose its print controls." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der verbundene LetraTag hat seine Drucksteuerung nicht bereitgestellt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La LetraTag conectada no ofreció sus controles de impresión."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続された LetraTag は印刷コントロールを提供していません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接的 LetraTag 未提供打印控制。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已連線的 LetraTag 未提供列印控制項。"
+          }
+        }
+      }
+    },
+    "The connected device did not expose the LT-200B print service." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das verbundene Gerät hat den LT-200B-Druckdienst nicht bereitgestellt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El dispositivo conectado no ofreció el servicio de impresión LT-200B."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続されたデバイスは LT-200B の印刷サービスを提供していません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接的设备未提供 LT-200B 打印服务。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已連線的裝置未提供 LT-200B 列印服務。"
+          }
+        }
+      }
+    },
+    "The crop corners must form one uncrossed photo boundary." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Ausschnittecken müssen eine einzige Fotobegrenzung ohne Überkreuzung bilden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las esquinas de recorte deben formar un único contorno de foto sin cruces."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切り取りの四隅は、交差のない 1 つの写真の境界を形成する必要があります。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "裁剪角点必须构成一个不交叉的照片边界。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "裁切角必須構成一個沒有交叉的相片邊界。"
+          }
+        }
+      }
+    },
+    "The design dimensions do not match a print area reported by this printer." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Abmessungen des Designs passen zu keinem Druckbereich, den dieser Drucker meldet."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las dimensiones del diseño no coinciden con ningún área de impresión que indique esta impresora."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デザインの寸法が、このプリンターから報告された印刷領域と一致しません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设计尺寸与此打印机报告的打印区域均不匹配。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設計尺寸不符合這部印表機回報的任何列印區域。"
+          }
+        }
+      }
+    },
+    "The design image could not be opened." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Designbild konnte nicht geöffnet werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo abrir la imagen del diseño."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デザイン画像を開けませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法打开设计图像。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法開啟設計影像。"
+          }
+        }
+      }
+    },
+    "The device adapter is unavailable." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Geräteadapter ist nicht verfügbar."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El adaptador del dispositivo no está disponible."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デバイスアダプターを利用できません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设备适配器不可用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法使用裝置配接器。"
+          }
+        }
+      }
+    },
+    "The edited scan could not be created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der bearbeitete Scan konnte nicht erstellt werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear el escaneo editado."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編集したスキャンを作成できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建编辑后的扫描件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法建立編輯後的掃描檔。"
+          }
+        }
+      }
+    },
+    "The label data could not be sent to the LetraTag." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Etikettendaten konnten nicht an den LetraTag gesendet werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudieron enviar los datos de la etiqueta a la LetraTag."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ラベルデータを LetraTag に送信できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法将标签数据发送到 LetraTag。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法將標籤資料傳送至 LetraTag。"
+          }
+        }
+      }
+    },
+    "The print preview could not be created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Druckvorschau konnte nicht erstellt werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear la vista previa de impresión."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "印刷プレビューを作成できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建打印预览。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法建立列印預覽。"
+          }
+        }
+      }
+    },
+    "The scan image could not be created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Scanbild konnte nicht erstellt werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear la imagen del escaneo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキャン画像を作成できませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建扫描图像。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法建立掃描影像。"
+          }
+        }
+      }
+    },
+    "The scan returned an unsupported file type." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Scan hat einen nicht unterstützten Dateityp geliefert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El escaneo devolvió un tipo de archivo no compatible."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキャンで、対応していないファイル形式が返されました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "扫描返回了不受支持的文件类型。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "掃描傳回了不支援的檔案類型。"
+          }
+        }
+      }
+    },
+    "The scanner could not return to its ready state: %@" : {
+      "comment" : "The placeholder is the underlying error message.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Scanner konnte nicht in den Bereitschaftszustand zurückkehren: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El escáner no pudo volver a estar listo: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキャナーを準備完了状態に戻せませんでした：%@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "扫描仪无法恢复到就绪状态：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "掃描器無法回到就緒狀態：%@"
+          }
+        }
+      }
+    },
+    "The selected Plustek ePhoto Z300 is no longer connected." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der ausgewählte Plustek ePhoto Z300 ist nicht mehr verbunden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Plustek ePhoto Z300 seleccionado ya no está conectado."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した Plustek ePhoto Z300 は接続されていません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选 Plustek ePhoto Z300 已断开连接。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所選的 Plustek ePhoto Z300 已中斷連線。"
+          }
+        }
+      }
+    },
+    "The selected device is no longer available." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das ausgewählte Gerät ist nicht mehr verfügbar."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El dispositivo seleccionado ya no está disponible."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したデバイスは利用できなくなりました。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选设备已不可用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所選的裝置已無法使用。"
+          }
+        }
+      }
+    },
+    "This Ivrato archive uses unsupported format version %lld." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %lld des Ivrato-Archivformats wird nicht unterstützt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este archivo de Ivrato usa la versión de formato %lld, que no es compatible."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この Ivrato アーカイブの形式バージョン %lld には対応していません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Ivrato 归档文件使用了不受支持的格式版本 %lld。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這個 Ivrato 封存檔使用不支援的格式版本 %lld。"
+          }
+        }
+      }
+    },
+    "This design could not be opened as a printable image." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Design konnte nicht als druckbares Bild geöffnet werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo abrir este diseño como imagen imprimible."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデザインを印刷可能な画像として開けませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法将此设计作为可打印图像打开。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法將這個設計開啟為可列印的影像。"
+          }
+        }
+      }
+    },
+    "This design does not match the calibrated LetraTag print area." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Design passt nicht zum kalibrierten LetraTag-Druckbereich."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este diseño no coincide con el área de impresión calibrada de la LetraTag."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデザインは、校正済みの LetraTag 印刷領域と一致しません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此设计与已校准的 LetraTag 打印区域不匹配。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這個設計不符合已校準的 LetraTag 列印區域。"
+          }
+        }
+      }
+    },
+    "This device does not support that action." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Gerät unterstützt diese Aktion nicht."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este dispositivo no admite esa acción."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデバイスはその操作に対応していません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此设备不支持该操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這部裝置不支援該操作。"
+          }
+        }
+      }
+    },
+    "This printer needs a device-specific preview and printable-area check before printing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Drucker benötigt vor dem Drucken eine gerätespezifische Vorschau und eine Prüfung des druckbaren Bereichs."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta impresora necesita una vista previa específica del dispositivo y una comprobación del área imprimible antes de imprimir."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このプリンターでは、印刷する前にデバイス固有のプレビューと印刷可能領域の確認が必要です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此打印机在打印前需要进行设备专属预览和可打印区域检查。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這部印表機在列印前，需要先進行裝置專屬的預覽和可列印區域檢查。"
+          }
+        }
+      }
+    },
+    "This scan cannot be opened as an image." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Scan kann nicht als Bild geöffnet werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este escaneo no se puede abrir como imagen."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このスキャンは画像として開けません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法将此扫描件作为图像打开。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法將這份掃描開啟為影像。"
+          }
+        }
+      }
+    },
+    "This scanner does not support the selected scan mode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Scanner unterstützt den ausgewählten Scanmodus nicht."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este escáner no admite el modo de escaneo seleccionado."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このスキャナーは、選択したスキャンモードに対応していません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此扫描仪不支持所选扫描模式。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這部掃描器不支援所選的掃描模式。"
+          }
+        }
+      }
+    },
+    "USB ID" : {
+      "comment" : "Device detail label for the USB vendor and product identifier.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB-ID"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID de USB"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB ID"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB ID"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB ID"
+          }
+        }
+      }
+    },
+    "USB location" : {
+      "comment" : "Device detail label for the USB port location identifier.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB-Standort"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ubicación USB"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB ロケーション"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB 位置"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB 位置"
+          }
+        }
+      }
+    },
+    "USB serial" : {
+      "comment" : "Device detail label for the USB serial number.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB-Seriennummer"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Número de serie USB"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB シリアル番号"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB 序列号"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USB 序號"
+          }
+        }
+      }
+    },
+    "Untitled design" : {
+      "comment" : "Default name for a design saved without a name.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Design ohne Titel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseño sin título"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名称未設定のデザイン"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未命名设计"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未命名的設計"
+          }
+        }
+      }
+    },
+    "Use a device canvas between 1 and 1,000 mm with a valid preview resolution." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende eine Geräte-Leinwand zwischen 1 und 1.000 mm mit gültiger Vorschauauflösung."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa un lienzo de dispositivo de entre 1 y 1000 mm con una resolución de vista previa válida."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1〜1,000 mm のデバイスキャンバスと、有効なプレビュー解像度を使用してください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请使用介于 1 到 1,000 mm 之间、且预览分辨率有效的设备画布。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請使用介於 1 到 1,000 mm 之間、且預覽解析度有效的裝置畫布。"
+          }
+        }
+      }
+    },
+    "White iron-on" : {
+      "comment" : "Label tape material that is ironed onto fabric.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weißes Bügelband"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termoadhesivo blanco"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイロン接着（白）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白色熨烫布"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白色燙布"
+          }
+        }
+      }
+    },
+    "White paper" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weißes Papier"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papel blanco"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "紙（白）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白色纸张"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白色紙質"
+          }
+        }
+      }
+    },
+    "White plastic" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weißer Kunststoff"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plástico blanco"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラスチック（白）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白色塑料"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白色塑膠"
+          }
+        }
+      }
+    },
+    "Yellow plastic" : {
+      "comment" : "Label tape material.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gelber Kunststoff"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plástico amarillo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラスチック（黄）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "黄色塑料"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "黃色塑膠"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

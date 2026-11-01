@@ -1,0 +1,81 @@
+---
+id: portable-engine
+title: Portable Engine
+description: Explore the Ivrato Engine's Rust crates and exported UniFFI functions, build and test it, generate Swift and Kotlin bindings, and see what links it today.
+sidebar_position: 4
+keywords:
+  - ivrato
+  - rust
+  - uniffi
+  - bindings
+  - ivrato engine
+tags:
+  - contributing
+  - rust
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Share device data, size checks, and Z300 rules between the Swift and Kotlin apps through one Rust package.
+
+## Crates
+
+The <Terminology title="Portable Rust rules shared with the apps through UniFFI" to="/docs/reference/terminology#ivrato-engine">Ivrato Engine</Terminology> lives in `packages/ivrato-engine` as a workspace of three crates.
+
+| Crate                   | Role                                                                       |
+|-------------------------|----------------------------------------------------------------------------|
+| `ivrato-engine-core`    | Holds the device data, size validation, and Z300 rules and state machines. |
+| `ivrato-engine-ffi`     | Exposes the UniFFI API that native clients call.                           |
+| `ivrato-engine-bindgen` | Generates Swift and Kotlin bindings from the built library.                |
+
+The workspace uses Rust edition 2024 with a minimum Rust version of 1.88, and it pins `uniffi` to `=0.32.2`. `rust-toolchain.toml` selects the stable toolchain with the `aarch64-apple-ios`, `aarch64-apple-ios-sim`, and `aarch64-linux-android` targets.
+
+## Exported API
+
+`ivrato-engine-ffi` exports 19 functions, including these:
+
+- `engine_info` reports the version and `ENGINE_SCHEMA_VERSION`, which is currently 8.
+- `dymo_letratag_200b_profile` and `plustek_ephoto_z300_profile` return validated <Terminology title="Fixed model data such as sizes and resolutions" to="/docs/reference/terminology#device-profile">device profiles</Terminology>.
+- `plustek_ephoto_z300_variant` maps a USB vendor and product number to a Z300 <Terminology title="A distinct revision within one model, such as M21U" to="/docs/reference/terminology#hardware-variant">variant</Terminology> and its <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">support state</Terminology>.
+- `transition_z300_session` applies one event to the Z300 session state machine.
+- `validate_print_area` checks dimensions against a built-in <Terminology title="An output size that a printer declares" to="/docs/reference/terminology#print-area">print area</Terminology>.
+- `parse_dymo_letratag_mac_address` reads the <Terminology title="Hardware address that tells Bluetooth units apart" to="/docs/reference/terminology#mac-address">MAC address</Terminology> from a LetraTag's Bluetooth name.
+
+The other functions pack and verify Z300 <Terminology title="Scanner maintenance that measures the sensor with a sheet" to="/docs/reference/terminology#calibration">calibration</Terminology> tables and describe Z300 scan parameters.
+
+## Device Data and Validation
+
+The <Terminology title="Portable Rust rules shared with the apps through UniFFI" to="/docs/reference/terminology#ivrato-engine">Ivrato Engine</Terminology>'s <Terminology title="Fixed model data such as sizes and resolutions" to="/docs/reference/terminology#device-profile">device profiles</Terminology> match the Swift ones, such as the LetraTag's "12 mm continuous label" with a printed length of 15.875 mm to 50.64125 mm. One difference: its Z300 <Terminology title="Fixed model data such as sizes and resolutions" to="/docs/reference/terminology#device-profile">profile</Terminology> lists `Scanning` and `Calibration`, while the app's Z300 <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> declares only `scanning`.
+
+## Generate Bindings
+
+```bash
+# Build the FFI library, then write Kotlin and Swift bindings to build/ivrato-engine-bindings.
+npm run bindings --workspace ivrato-package-engine
+
+# Write Swift bindings for the qualification tests into packages/IvratoCore/build/qualification.
+npm run qualification:bindings:swift --workspace ivrato-package-engine
+```
+
+Binding generation reads `target/release/libivrato_engine_ffi.dylib`, so it needs a macOS host.
+
+## Current Integration Status
+
+- The apps don't link the <Terminology title="Portable Rust rules shared with the apps through UniFFI" to="/docs/reference/terminology#ivrato-engine">Ivrato Engine</Terminology>. `packages/IvratoCore/Package.swift` adds an `IvratoEngine` target only when `IVRATO_INCLUDE_RUST_ENGINE=1` is set, and only the test target depends on it.
+- The Android app doesn't use the <Terminology title="Portable Rust rules shared with the apps through UniFFI" to="/docs/reference/terminology#ivrato-engine">Ivrato Engine</Terminology> either.
+- The LetraTag encoder, scan image processing, and design rendering exist only in Swift, in `DYMOLetraTagEncoder`, `ScanImageProcessor`, and `DesignRasterizer`.
+
+## Tests
+
+```bash
+# Check formatting, run Clippy, cross-check for iOS and Android, and run the tests.
+npm run check --workspace ivrato-package-engine
+```
+
+Every command goes through `scripts/rust.mjs`, which needs `rustup`.
+
+## Related
+
+- [Architecture](/docs/contributing/architecture)
+- [Build from Source](/docs/contributing/build-from-source)
+- [Hardware Qualification](/docs/contributing/hardware-qualification)

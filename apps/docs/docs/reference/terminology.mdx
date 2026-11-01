@@ -1,0 +1,245 @@
+---
+id: terminology
+title: Terminology
+description: Look up the terms used across the Ivrato documentation, from device adapters and print areas to scan retention, archives, and support states.
+sidebar_position: 2
+keywords:
+  - ivrato
+  - terminology
+  - glossary
+  - definitions
+  - concepts
+tags:
+  - reference
+  - terminology
+---
+
+Look up the terms and concepts used throughout the Ivrato documentation.
+
+## Local-First
+
+Ivrato keeps your designs, prints, scans, and saved devices in app storage on your device. Copies leave the device only through iCloud sync or the exports you start.
+
+## WYSIWYG
+
+What you see is what you get. Print Preview shows the exact image prepared for the printer, which is the image the printer receives and Library saves.
+
+The editor canvas is a working view, not the final output.
+
+## DPI
+
+Dots per inch, the resolution a device works at. The DYMO LetraTag 200B prints at 160 dpi, and the Plustek ePhoto Z300 scans at 300 or 600 DPI.
+
+## BLE
+
+Bluetooth Low Energy, the wireless connection the DYMO LetraTag 200B uses. Ivrato finds BLE printers inside the app, so pairing a printer in the system Bluetooth settings isn't needed and doesn't add it to Ivrato.
+
+## MAC Address
+
+The hardware address of a Bluetooth unit. For the LetraTag, Ivrato reads the 12-digit address at the end of the printer's Bluetooth name and shows it as "MAC address".
+
+It helps you tell units apart, but it doesn't prove the model.
+
+## USB ID
+
+The vendor and product numbers that identify a USB model, shown as `VVVV:PPPP`. The Plustek ePhoto Z300 M21U reports `07B3:143D`, and the M11U reports `07B3:131C`.
+
+## App Sandbox
+
+The macOS rules that limit what an app can access. The Mac app runs inside the App Sandbox with permission to use Bluetooth, USB devices, files you choose, and iCloud.
+
+## CloudKit
+
+Apple's iCloud database service. Ivrato stores one private record that holds a snapshot of your whole Library in its iCloud container, `iCloud.io.cbnventures.ivrato`.
+
+## Device Adapter
+
+The software that connects Ivrato to one kind of hardware. It finds the hardware, declares what it can do and which sizes or resolutions it offers, and carries out each job.
+
+Ivrato lists only devices that an installed adapter can identify. Every Apple build includes the DYMO LetraTag 200B adapter and the two demo devices, and the Mac app adds the Plustek ePhoto Z300 adapter.
+
+## Capability
+
+An action that a device declares. Ivrato knows three capabilities: printing, scanning, and calibration, and it offers only the actions a device declares.
+
+## Device Profile
+
+Fixed data for one model, kept separate from the code that talks to the device. For example, the LetraTag profile sets 12 mm tape, 160 dpi, and the shortest and longest label it can print.
+
+## Pairing
+
+Adding a device to Ivrato's saved device list from the **Pair a Device** sheet. The list is saved on this device only and isn't part of iCloud sync or archives.
+
+It's separate from pairing in the system Bluetooth settings. **Forget Device** removes a device from the list without changing Library.
+
+## Demo Device
+
+A built-in simulated printer or scanner, the **Demo Printer** or the **Demo Photo Scanner**, for trying Ivrato without hardware. Demo devices never count as evidence of hardware support.
+
+## Identity Field
+
+A label and value that a device shows so you can tell units apart. The LetraTag shows "MAC address", and the Z300 shows "Hardware variant", "USB ID", "USB location", and "USB serial" when the scanner reports one.
+
+## Device Readiness
+
+The status that shows whether a saved device can act right now: "Unavailable", "Preparing", "Ready", or "Needs attention". A saved device stays listed while it's off, but its actions wait until Ivrato finds it again.
+
+## Periodic Discovery
+
+The automatic recheck of saved hardware while Ivrato is open. The first search for new hardware always starts from you, and nothing runs while Ivrato is closed.
+
+## Retained Session
+
+A device that Ivrato keeps started up for as long as the app runs. The Plustek ePhoto Z300 works this way: its light stays blue while Ivrato is open and turns yellow again when you quit Ivrato or forget the scanner.
+
+## Hardware Variant
+
+A distinct revision within one model. Z300 scanners report either M21U (`07B3:143D`) or M11U (`07B3:131C`), and Ivrato offers only the M21U.
+
+## Support State
+
+How much tested evidence backs a hardware model: Recognized, Qualification, Verified, or Supported. Ivrato's portable engine records a state for each Z300 variant, and the apps don't show states yet.
+
+## Research Target
+
+A docs-only label for hardware the project studies but has no adapter for. It isn't a support state, and the American Crafts PrintMaker is the current example.
+
+## Recognized Device
+
+The Recognized support state: Ivrato knows the hardware's identity but doesn't turn on printing or scanning for it. The Z300 M11U is Recognized, and Ivrato hides it from device searches.
+
+## Qualification
+
+The support state for a candidate model that's being tested on physical hardware under maintainer direction. The Z300 M21U is in Qualification.
+
+The planned process uses official test builds and diagnostic exports, which don't exist yet. Today, maintainers run opt-in hardware tests.
+
+## Verified Support
+
+The Verified support state, reached when a model's required workflows complete on physical hardware with reviewed evidence. No model has reached it yet.
+
+## Supported Device
+
+The Supported support state: a verified model that's enabled in a production release and listed in its support documentation. No model is Supported yet.
+
+## Working Canvas
+
+The editing area of a design, whose shape isn't the printed size. New labels start on a 100 × 30 mm canvas and new image designs on 100 × 100 mm.
+
+You choose the printer and output size in Print Preview, which fits a copy of the design to that printer.
+
+## Print Area
+
+An output size that a printer declares, shown as **Output** in Print Preview. There are no custom width or height fields, and examples include the LetraTag's "12 mm continuous label" and the Demo Printer's "Demo label".
+
+## Automatic Length
+
+A label length that Ivrato picks from the design's text, image, and canvas shape, within the printer's limits. The LetraTag's printed length runs from 15.875 mm to about 50.6 mm.
+
+## Printable Area
+
+The part of the media that can receive print, shown under **Exact Preview** in Print Preview. On the LetraTag it's a 4.7625 mm band across 12 mm tape, with a 9 mm margin at each end of the label.
+
+## Cut Length
+
+The full length of a finished label, margins included. A LetraTag label is 33.875 mm long at its shortest and grows with its content up to about 68.6 mm.
+
+## Prepared Output
+
+The device-ready image that Ivrato makes from your design for one printer. Print Preview shows it, the printer receives it, and Library keeps it.
+
+For example, for the LetraTag the prepared output is a pattern of black dots.
+
+## Alignment Notice
+
+A short note under the preview about how closely the print matches it. The LetraTag's notice reads "Print placement may vary slightly from the preview."
+
+## Scan Mode
+
+A resolution that a scanner declares, chosen under **Resolution** in the scan dialog. The Z300 offers "300 DPI", the default, and "600 DPI", and a scanner that declares none shows "Device default".
+
+## Automatic Scanning
+
+A scan dialog setting that keeps scanning one photo after another. After you save or discard each review, Ivrato waits for the next photo, and review titles count up, such as "Review Scan 2".
+
+## Edge Detection
+
+The automatic suggestion of a photo's four corners when a new scan's review opens. It's only a suggestion that you can adjust, and it can report "No clear border was found."
+
+## Perspective Crop
+
+A four-corner crop that also straightens skew when Ivrato saves the scan. The corner positions define the crop, and zooming or panning only changes your view.
+
+## Scan Retention
+
+The app-wide choice of which scan files Library keeps after review: Original, Cropped, or Both, with Both as the default. It's called **Keep in Library** in the review screen and **Keep after review** in Settings.
+
+Original keeps only the full scan. Cropped keeps only the reviewed crop and discards the full scan, and Both keeps the full scan plus an edited copy.
+
+## Edited Copy
+
+A separate PNG that Ivrato saves from a reviewed scan, together with the review settings, without changing the source file. Library previews show the edited copy for scans saved with Both.
+
+## Calibration
+
+Scanner maintenance that measures the scanner's sensor using a calibration sheet. It's a capability a device can declare, and no device in Ivrato offers it yet.
+
+## Calibration Sheet
+
+The sheet that a scanner's calibration reads. It's supplied by the scanner's manufacturer and isn't a photo, document, or blank paper.
+
+## Calibration Authorization
+
+The two-step safeguard in Ivrato's calibration flow. A device can start up and detect the sheet without moving it, and only after you choose **Start Calibration** does it check the sheet again and begin.
+
+## Manufacturer Calibration
+
+The calibration data stored in the scanner's own memory. Ivrato reads and applies it before every Z300 scan but never writes it, so recalibrating means using Plustek's own software.
+
+## Library Category
+
+A named group of scans in Library. You pick one in the scan dialog, where **Automatic** creates a category named after the scan session's date and time, or you create one with **Create Category**.
+
+A scan's category travels with it in iCloud sync and archives. The list of category names stays on the device.
+
+## Editable Copy
+
+A new design made from a completed print with **Edit Copy in Create**, named after the print with "copy" added. The Library item stays unchanged.
+
+Prints without saved design data become a design built from the saved image or text.
+
+## Ivrato Archive
+
+A portable copy of your Library in one JSON file with the `.ivrato` extension, with every file embedded inside. It holds designs, prints, scans, edited copies, and their settings, but not saved devices.
+
+An archive isn't encrypted, and importing one adds its contents to your Library instead of replacing it.
+
+## iCloud Sync
+
+The private iCloud copy of your whole Library, turned on by default under **Sync Library with iCloud** in Settings. It runs at launch and after each change.
+
+The newer copy wins, so a newer iCloud copy replaces this device's whole Library.
+
+## Planned Subscription
+
+A future paid plan for label creation and the full design editor, while image printing and scanning stay free. It isn't built yet: there's no purchase code, and development builds unlock everything.
+
+## Device Descriptor
+
+The record for one discovered unit, with the fields `id`, `name`, `adapterIdentifier`, `capabilities`, `isSimulated`, `identityFields`, `printAreas`, and `scanModes`. Ivrato also saves descriptors as its list of saved devices.
+
+## Device Registry
+
+The router that runs discovery across every adapter and sends each request to the adapter that owns the device. It checks that a device declares a capability before routing to it, and it reports each adapter's failures separately as "Discovery issues".
+
+## Protocol Engine
+
+The code that builds and reads one device family's commands, such as `DYMOLetraTagEncoder` and `DYMOLetraTagProtocol` for the LetraTag. It isn't the same thing as the Ivrato Engine, the Rust package.
+
+## Transport
+
+The native code that connects to a device and moves bytes. On Apple platforms, `BluetoothGATTTransport` uses Core Bluetooth, and the Z300 transport tries an IOUSBLib compatibility layer before IOUSBHost.
+
+## Ivrato Engine
+
+The portable Rust package in `packages/ivrato-engine`, with device profiles, print area validation, and Z300 rules, exposed through UniFFI as 19 functions. It generates Swift and Kotlin bindings, but the apps don't link it yet.

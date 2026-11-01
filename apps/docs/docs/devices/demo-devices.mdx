@@ -1,0 +1,64 @@
+---
+id: demo-devices
+title: Demo Devices
+description: Try printing and scanning without hardware by adding the Demo Printer and Demo Photo Scanner, and see how Ivrato marks demo work in Library.
+sidebar_position: 3
+keywords:
+  - ivrato
+  - demo devices
+  - demo printer
+  - demo scanner
+  - simulation
+tags:
+  - devices
+  - demo
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Try printing and scanning without hardware by adding the simulated printer and scanner built into Ivrato.
+
+## What Demo Devices Are
+
+<Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">Demo devices</Terminology> are simulations inside the app. They follow the same steps as real hardware, so you can learn the app before you connect anything.
+
+- They stay available under **Try a demo** in **Pair a Device** until you add them.
+- Ivrato labels them "Sample device" in **Pair a Device** and "SIMULATED DEVICE" in their details, or "In-app simulation" on Mac.
+
+## Add a Demo
+
+1. Open **Devices** and choose **Pair a Device**.
+2. Under **Try a demo**, choose **Add Demo** next to the Demo Printer or the Demo Photo Scanner.
+
+## Demo Printer
+
+The Demo Printer declares two <Terminology title="An output size that a printer declares" to="/docs/reference/terminology#print-area">print areas</Terminology>, and it accepts color and prepares your design without changing it.
+
+| Output     | Size         |
+|------------|--------------|
+| Demo label | 90 × 30 mm   |
+| Demo photo | 150 × 100 mm |
+
+In Print Preview, its print button reads **Run Demo Print** instead of **Print Design**.
+
+### Text-Only Demo Print
+
+The Demo Printer's details also offer **Text-only demo print**, which saves plain text to Library without any label size or layout. Enter a **Job name** and the **Text to save**, then choose **Run Demo Print**.
+
+## Demo Photo Scanner
+
+The Demo Photo Scanner has no resolution choices, so the scan dialog shows **Resolution** as "Device default". Choosing **Create Demo Scan** makes a generated 640 × 400 pixel picture, which opens in review like any other scan.
+
+## Demo Work in Library
+
+Ivrato saves prints and scans from <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology> to Library like any other work. Their details show a "DEMO" badge on iPhone and iPad, and "Source: Simulation" on Mac.
+
+## What Demos Don't Prove
+
+A <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo device</Terminology> behaves the same way everywhere, so it says nothing about whether a physical printer or scanner works with Ivrato. Only physical testing moves a model through the <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">support states</Terminology> on [Device Compatibility](/docs/devices/compatibility).
+
+## Related
+
+- [Pair a Device](/docs/devices/pair-a-device)
+- [Print Preview](/docs/printing/print-preview)
+- [Scan a Photo](/docs/scanning/scan-a-photo)

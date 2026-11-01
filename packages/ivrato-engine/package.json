@@ -1,0 +1,25 @@
+{
+  "name": "ivrato-package-engine",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "check": "nova utility run-scripts --sequential \"check:*\"",
+    "check:format": "node ./scripts/rust.mjs cargo fmt --all -- --check",
+    "check:lint": "node ./scripts/rust.mjs cargo clippy --workspace --all-targets -- -D warnings",
+    "check:target-android": "node ./scripts/rust.mjs cargo check -p ivrato-engine-ffi --target aarch64-linux-android",
+    "check:target-ios": "node ./scripts/rust.mjs cargo check -p ivrato-engine-ffi --target aarch64-apple-ios",
+    "check:target-ios-simulator": "node ./scripts/rust.mjs cargo check -p ivrato-engine-ffi --target aarch64-apple-ios-sim",
+    "check:test": "node ./scripts/rust.mjs cargo test --workspace",
+    "build": "node ./scripts/rust.mjs cargo build --workspace --release",
+    "clean": "node ./scripts/rust.mjs cargo clean",
+    "bindings": "nova utility run-scripts --sequential \"bindings:*\"",
+    "bindings:build": "node ./scripts/rust.mjs cargo build --release -p ivrato-engine-ffi",
+    "bindings:kotlin": "node ./scripts/rust.mjs cargo run --release -p ivrato-engine-bindgen -- generate --library target/release/libivrato_engine_ffi.dylib --language kotlin --out-dir ../../build/ivrato-engine-bindings/kotlin --no-format",
+    "bindings:swift": "node ./scripts/rust.mjs cargo run --release -p ivrato-engine-bindgen -- generate --library target/release/libivrato_engine_ffi.dylib --language swift --out-dir ../../build/ivrato-engine-bindings/swift --no-format",
+    "qualification:bindings:swift": "node ./scripts/rust.mjs cargo run --release -p ivrato-engine-bindgen -- generate --library target/release/libivrato_engine_ffi.dylib --language swift --out-dir ../IvratoCore/build/qualification/IvratoEngine --no-format"
+  },
+  "engines": {
+    "node": "^22 || ^24 || ^26"
+  }
+}

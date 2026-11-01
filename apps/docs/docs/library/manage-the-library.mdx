@@ -1,0 +1,94 @@
+---
+id: manage-the-library
+title: Manage the Library
+description: Browse completed prints and scans, group scans into categories, and rename, export, delete, or copy any Library item from its details screen.
+sidebar_position: 1
+keywords:
+  - ivrato
+  - library
+  - gallery
+  - categories
+  - rename
+  - export
+tags:
+  - library
+  - gallery
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Find every completed print and scan in one gallery, then rename, export, copy, or delete each item from its details.
+
+## Browse the Gallery
+
+Library opens with "Saved prints and scans, in one place." The **All**, **Prints**, and **Scans** filters each show how many items they hold.
+
+- The gallery uses two columns on iPhone and adapts to the window width on iPad and Mac.
+- A scan saved with Both shows its <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology> in the gallery.
+
+## Use Categories
+
+Each scan can belong to a <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology>, which you choose in the scan dialog.
+
+- **All scans** shows every scan, and each named <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> shows only its own scans.
+- **Create Category** adds a new <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> after you give it a name.
+- Prints don't have <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">categories</Terminology>, so choosing a <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> shows scans only.
+- The list of <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> names stays on this device. Each scan keeps its own <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology> in <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> and <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archives</Terminology>.
+
+## Open an Item
+
+Choose an item to open its details.
+
+| Detail                                                                                                                          | What it shows                                                                                                                                                |
+|---------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Type                                                                                                                            | The kind of item, such as "Label design", "Image print", or "Original + cropped scan".                                                                       |
+| Device                                                                                                                          | The printer or scanner that made it.                                                                                                                         |
+| <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">Category</Terminology> | The scan's <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">category</Terminology>, when it has one. |
+| Completed                                                                                                                       | The date and time it finished.                                                                                                                               |
+| Design canvas                                                                                                                   | For a print, the size of the printed area, in millimeters.                                                                                                   |
+| Saved image                                                                                                                     | The size of the saved image, in pixels.                                                                                                                      |
+
+Work from <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology> shows a "DEMO" badge on iPhone and iPad, and "Source: Simulation" on Mac.
+
+## Item Actions
+
+| Action                                         | Available for    | What it does                                                                                                                                                                         |
+|------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Export Original** or **Export Cropped Scan** | Prints and scans | Shares one saved file through the share sheet.                                                                                                                                       |
+| **Review and Edit Scan**                       | Scans            | Opens the scan in review, where you can save an <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology>. |
+| **Edit Copy in Create**                        | Prints           | Saves an <Terminology title="A new design made from a completed print" to="/docs/reference/terminology#editable-copy">editable copy</Terminology> as a new design and opens it.      |
+| **Rename**                                     | Prints and scans | Changes the name shown in Library.                                                                                                                                                   |
+| **Delete**                                     | Prints and scans | Removes the item and every file kept with it.                                                                                                                                        |
+
+**Rename** and **Delete** sit under **Manage item**.
+
+## Rename
+
+Choose **Rename**, enter a new name, and choose **Save**. Renaming changes only the name shown in Library, and an empty name isn't accepted.
+
+## Export
+
+Export shares the item's saved file without changing it. For a print, that's the image the printer received, or the saved text from a **Text-only demo print**.
+
+For a scan, **Export Original** shares the complete scan, and **Export Cropped Scan** appears instead when only the crop was kept. An <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology> is exported from the review screen, as [Review and Edit Scans](/docs/scanning/review-and-edit-scans#export) describes.
+
+## Delete
+
+Choose **Delete**, then **Delete Library Item** to confirm.
+
+:::danger
+Deleting permanently removes the item and every file kept with it from Ivrato, including its original image, <Terminology title="Separate PNG saved from a reviewed scan" to="/docs/reference/terminology#edited-copy">edited copy</Terminology>, and review settings. With <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology> on, the item is also removed from the iCloud copy.
+:::
+
+## Create an Editable Copy
+
+**Edit Copy in Create** saves a new design named after the print with "copy" added, then opens it in the editor. The print in Library stays unchanged.
+
+- When the print has saved design data, the copy restores its text, image, and canvas.
+- An older print without design data becomes a design built from its saved image, whose separate layers can't be recovered, or from its saved text.
+
+## Related
+
+- [Review and Edit Scans](/docs/scanning/review-and-edit-scans)
+- [iCloud Sync](/docs/library/icloud-sync)
+- [Ivrato Archives](/docs/library/ivrato-archives)

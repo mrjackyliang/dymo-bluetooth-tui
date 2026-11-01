@@ -1,0 +1,10 @@
+{
+  "label": "Getting Started",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Check what you need, take a first tour of the app, compare platforms, and see which features are planned to stay free."
+  }
+}

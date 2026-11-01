@@ -1,0 +1,184 @@
+/**
+ * Ivrato documentation accents.
+ *
+ * Keeps device status, plan boundaries, and workflow cards consistent across
+ * MDX pages while leaving Nova's layout and accessibility behavior intact.
+ */
+
+.ivrato-doc-lede {
+  margin-block: 0 1.75rem;
+  padding: 1.25rem 1.35rem;
+  font-family: var(--nova-font-display);
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  line-height: 1.55;
+  background:
+    linear-gradient(120deg, color-mix(in srgb, var(--nova-color-primary-500) 10%, transparent), transparent 60%),
+    var(--nova-color-surface-raised);
+  border: 1px solid color-mix(in srgb, var(--nova-color-primary-500) 25%, var(--nova-color-border));
+  border-left: 4px solid var(--nova-color-primary-500);
+  border-radius: var(--nova-shape-radius);
+}
+
+.ivrato-card-grid {
+  display: grid;
+  gap: 0.85rem;
+  margin-block: 1.25rem 2rem;
+}
+
+.ivrato-doc-card {
+  min-width: 0;
+  padding: 1.15rem;
+  background: var(--nova-color-surface-raised);
+  border: 1px solid var(--nova-color-border);
+  border-radius: calc(var(--nova-shape-radius) * 1.1);
+}
+
+.ivrato-doc-card h3 {
+  margin: 0.35rem 0 0.4rem;
+  font-size: 1rem;
+}
+
+.ivrato-doc-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--nova-color-text-muted);
+}
+
+.ivrato-card-kicker {
+  font-family: var(--nova-font-code);
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: var(--nova-color-primary-600);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.ivrato-status-list {
+  display: grid;
+  gap: 0.65rem;
+  margin-block: 1rem 2rem;
+}
+
+.ivrato-status-list > div {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, auto) 1fr;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 0.9rem;
+  background: var(--nova-color-surface-raised);
+  border: 1px solid var(--nova-color-border);
+  border-radius: var(--nova-shape-radius);
+}
+
+.ivrato-status-list p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--nova-color-text-muted);
+}
+
+.ivrato-status {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 0.32rem 0.58rem;
+  font-family: var(--nova-font-code);
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+}
+
+.ivrato-status--supported {
+  color: #307552;
+  background: rgb(48 117 82 / 9%);
+}
+
+.ivrato-status--verification {
+  color: #a34b2f;
+  background: rgb(163 75 47 / 9%);
+}
+
+.ivrato-status--research {
+  color: #856018;
+  background: rgb(133 96 24 / 10%);
+}
+
+.ivrato-status--unavailable {
+  color: #74706d;
+  background: rgb(116 112 109 / 9%);
+}
+
+.ivrato-device-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block: 0 2rem;
+  padding: 1.1rem 1.2rem;
+  background:
+    linear-gradient(125deg, color-mix(in srgb, var(--nova-color-secondary-500) 9%, transparent), transparent 65%),
+    var(--nova-color-surface-raised);
+  border: 1px solid var(--nova-color-border);
+  border-radius: calc(var(--nova-shape-radius) * 1.15);
+}
+
+.ivrato-device-heading > div {
+  flex: 1 1 22rem;
+}
+
+.ivrato-device-heading p {
+  margin: 0.65rem 0 0;
+  color: var(--nova-color-text-muted);
+}
+
+.ivrato-device-heading > strong {
+  font-family: var(--nova-font-code);
+  font-size: 0.72rem;
+  color: var(--nova-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.theme-doc-markdown table th {
+  background: color-mix(in srgb, var(--nova-color-primary-500) 7%, var(--nova-color-surface-raised));
+}
+
+.theme-doc-markdown table tr:hover td {
+  background: color-mix(in srgb, var(--nova-color-secondary-500) 4%, transparent);
+}
+
+[data-theme='dark'] .ivrato-card-kicker {
+  color: var(--nova-color-primary-300);
+}
+
+[data-theme='dark'] .ivrato-status--supported {
+  color: #78d7aa;
+}
+
+[data-theme='dark'] .ivrato-status--verification {
+  color: #ff9c7f;
+}
+
+[data-theme='dark'] .ivrato-status--research {
+  color: #f2c56d;
+}
+
+[data-theme='dark'] .ivrato-status--unavailable {
+  color: #bbb5b0;
+}
+
+@media (min-width: 700px) {
+  .ivrato-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .ivrato-status-list > div {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+}

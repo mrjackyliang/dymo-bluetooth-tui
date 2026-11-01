@@ -1,0 +1,82 @@
+---
+id: app-tour
+title: App Tour
+description: Find your way around the five areas of Ivrato, from Home to Settings, on iPhone, iPad, and Mac, and learn what each device status label means.
+sidebar_position: 3
+keywords:
+  - ivrato
+  - app tour
+  - navigation
+  - sidebar
+  - tab bar
+tags:
+  - getting started
+  - navigation
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Find your way around the five areas of Ivrato so you know where to start a print, a scan, or a change to your settings.
+
+## The Five Areas
+
+| Area     | What it's for                                                                                                                                                                                                                                                                                                                   |
+|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Home     | Shows your Library counts and the devices you can use right now.                                                                                                                                                                                                                                                                |
+| Create   | Starts new labels and image designs, and lists your saved designs.                                                                                                                                                                                                                                                              |
+| Devices  | Lists the printers and scanners you've added, and opens **Pair a Device**.                                                                                                                                                                                                                                                      |
+| Library  | Holds your completed prints and scans.                                                                                                                                                                                                                                                                                          |
+| Settings | Holds the scan file default, <Terminology title="Portable single-file copy of your Library" to="/docs/reference/terminology#ivrato-archive">archive</Terminology> import and export, and <Terminology title="Private iCloud copy of your whole Library" to="/docs/reference/terminology#icloud-sync">iCloud sync</Terminology>. |
+
+## Home
+
+On iPhone and iPad, Home opens with "Ready when your hardware is" and three counts: **Saved scans**, **<Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">Categories</Terminology>**, and **Printers & scanners**. The **AVAILABLE NOW** list shows the devices you've added that Ivrato can reach right now.
+
+- A scanner in the list has a **Scan** button, and a printer has an **Open** button.
+- **Refresh Devices** in the toolbar searches for your devices again.
+- On Mac, the counts read **Saved scans**, **<Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">Library categories</Terminology>**, and **Available printers & scanners**, and the buttons read **Open Scan** and **Open Printer**.
+
+## Create
+
+Create holds the **New label** and **New image design** starters, plus the designs you've saved under **Your designs**. A design isn't tied to a printer, because you choose the printer in Print Preview.
+
+See [Design Editor](/docs/printing/design-editor) for the editing tools.
+
+## Devices
+
+Devices lists the hardware and <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">demo devices</Terminology> you've added under **Your devices**, each with its <Terminology title="Status: Unavailable, Preparing, Ready, or Needs attention" to="/docs/reference/terminology#device-readiness">readiness</Terminology> status. Choose a device to see its details, or choose **Pair a Device** to add another.
+
+## Library
+
+Library shows your completed prints and scans, with **All**, **Prints**, and **Scans** filters and scan <Terminology title="A named group of scans in Library" to="/docs/reference/terminology#library-category">categories</Terminology>. See [Manage the Library](/docs/library/manage-the-library).
+
+## Settings
+
+Settings has three sections: **Scan Files**, **Library Transfer**, and **iCloud**. See [Settings](/docs/reference/settings) for each option.
+
+## iPhone and iPad Layout
+
+- A tab bar at the bottom of the screen holds **Home**, **Create**, **Devices**, **Library**, and **Settings**.
+- The scan dialog opens as a sheet over the rest of the app.
+
+## Mac Layout
+
+- The sidebar's **Workspace** section holds **Home**, **Create**, **Devices**, and **Library**, and **Settings** sits at the bottom of the sidebar.
+- The toolbar holds **Hide Sidebar** or **Show Sidebar**, and **Refresh Devices**.
+- Detail screens show a large preview next to a side panel of controls.
+- When you quit, Ivrato first ends any <Terminology title="A device kept ready while Ivrato runs" to="/docs/reference/terminology#retained-session">retained session</Terminology>, such as the Plustek ePhoto Z300's, so quitting can take a moment.
+
+## Device Status Labels
+
+| Status          | Meaning                                                                                                                                                                                                                                   |
+|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Ready           | Ivrato found the device and it can act now. <Terminology title="Built-in simulated printer or scanner for trying Ivrato" to="/docs/reference/terminology#demo-device">Demo devices</Terminology> show **Demo ready**, or **DEMO** on Mac. |
+| Preparing       | Ivrato found the device and is still starting it up, as it does with the Plustek ePhoto Z300.                                                                                                                                             |
+| Unavailable     | Ivrato didn't find the device in its latest search, for example because it's off or out of range. Its actions stay off until Ivrato finds it again.                                                                                       |
+| Needs attention | Ivrato couldn't start or check the device, and the device's detail screen shows the reason.                                                                                                                                               |
+
+## Related
+
+- [First Steps](/docs/getting-started/first-steps)
+- [Platform Support](/docs/getting-started/platform-support)
+- [Pair a Device](/docs/devices/pair-a-device)

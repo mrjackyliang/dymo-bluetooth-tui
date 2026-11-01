@@ -1,0 +1,72 @@
+---
+id: report-a-problem
+title: Report a Problem
+description: Gather the details a useful Ivrato bug report needs, collect logs with a Mac, and choose the right GitHub issue form for bugs, feature ideas, or support.
+sidebar_position: 2
+keywords:
+  - ivrato
+  - bug report
+  - logs
+  - github issues
+  - console
+tags:
+  - help
+  - bug reports
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Send a bug report that the maintainers can reproduce, with the details and logs the issue form asks for.
+
+## Before You Report
+
+- Work through [Troubleshooting](/docs/help/troubleshooting) for your symptom.
+- Repeat the problem once and note exactly what you did.
+- Remove personal content from any screenshots, scans, or logs you plan to share.
+
+## What to Include
+
+The Bug Report form asks for these details:
+
+- **Email address** — The form shows it publicly, so an alias you can access is a good choice.
+- **What happened** — The steps that led to the problem, what you expected, and what you got instead.
+- **Program version** — On Mac, the standard **About Ivrato** window in the app menu shows it. The iPhone and iPad app doesn't show its version.
+- **Device type** — iPhone, iPad, Mac, or another device.
+- **Operating system version** — Such as the iOS or macOS version.
+- **Logs** — The form requires logs related to the problem, and reports without relevant logs are closed.
+
+These details also help, even though the form doesn't ask for them:
+
+- The printer or scanner model, with its <Terminology title="A distinct revision within one model, such as M21U" to="/docs/reference/terminology#hardware-variant">hardware variant</Terminology> and <Terminology title="Vendor and product numbers that identify a USB model" to="/docs/reference/terminology#usb-id">USB ID</Terminology> when it shows them.
+- The exact message Ivrato showed.
+- Whether Plustek's or DYMO's own software was open at the time.
+
+## Collect Logs
+
+Ivrato writes logs only for Bluetooth printing with the DYMO LetraTag 200B, under the subsystem `io.cbnventures.ivrato`. Scanner and Library actions don't write logs yet, so for those problems, include the exact message Ivrato showed.
+
+On a Mac, start this command in Terminal before you repeat the problem:
+
+```bash
+# Stream Ivrato's log messages, including debug-level detail.
+log stream --level debug --predicate 'subsystem == "io.cbnventures.ivrato"'
+```
+
+For an iPhone or iPad, connect it to a Mac, open the Console app, select the device, and search for `io.cbnventures.ivrato`. Choose **Action** > **Include Debug Messages** in Console to see every message.
+
+## Where to Report
+
+The [Ivrato GitHub repository](https://github.com/cbnventures/ivrato/issues) offers three issue forms, and blank issues are turned off:
+
+- **Bug Report** — For something that doesn't work as described.
+- **Feature Request** — For a new idea.
+- **Support Request** — Only for sponsors and people who have contributed heavily to the project.
+
+## Offering Test Hardware
+
+If you own a printer or scanner that Ivrato doesn't work with yet, see [Hardware Qualification](/docs/contributing/hardware-qualification) for how hardware support is tested.
+
+## Related
+
+- [Troubleshooting](/docs/help/troubleshooting)
+- [Device Compatibility](/docs/devices/compatibility)

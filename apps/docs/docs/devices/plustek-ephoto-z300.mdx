@@ -1,0 +1,67 @@
+---
+id: plustek-ephoto-z300
+title: Plustek ePhoto Z300
+description: Scan photos with the Plustek ePhoto Z300 M21U over USB on Mac, with its scan modes, image sizes, status light, and how its calibration works today.
+sidebar_position: 5
+keywords:
+  - ivrato
+  - plustek ephoto z300
+  - photo scanner
+  - usb
+  - mac
+  - m21u
+tags:
+  - devices
+  - scanners
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Scan photos with the Plustek ePhoto Z300 photo scanner connected to your Mac over USB.
+
+## Status
+
+- The M21U <Terminology title="A distinct revision within one model, such as M21U" to="/docs/reference/terminology#hardware-variant">hardware variant</Terminology>, with <Terminology title="Vendor and product numbers that identify a USB model" to="/docs/reference/terminology#usb-id">USB ID</Terminology> `07B3:143D`, is in <Terminology title="Maintainer-directed physical testing of a candidate model" to="/docs/reference/terminology#qualification">Qualification</Terminology> and works in current development builds of the Mac app.
+- The M11U <Terminology title="A distinct revision within one model, such as M21U" to="/docs/reference/terminology#hardware-variant">variant</Terminology>, with <Terminology title="Vendor and product numbers that identify a USB model" to="/docs/reference/terminology#usb-id">USB ID</Terminology> `07B3:131C`, is only <Terminology title="Known hardware whose printing or scanning stays off" to="/docs/reference/terminology#recognized-device">Recognized</Terminology>, so Ivrato hides it from device searches.
+- iPhone and iPad can't use the Z300, because it needs a direct USB connection that only the Mac app supports.
+
+## Before You Scan
+
+- Connect the scanner to your Mac by USB and turn it on.
+- Quit Plustek's own software first. While Ivrato is open, it keeps exclusive control of the scanner, so only one app can use it at a time.
+- Add the scanner in **Pair a Device**, as [Pair a Device](/docs/devices/pair-a-device) describes.
+- Start each scan with the feeder empty, then insert the photo after you choose **Start Scan**.
+- Insert the photo within 60 seconds. Otherwise, the scan stops with "Insert a photo into the Plustek ePhoto Z300 before scanning."
+
+## Scan Modes and Output
+
+| <Terminology title="A resolution a scanner declares, such as 300 DPI" to="/docs/reference/terminology#scan-mode">Scan mode</Terminology> | Image width           | Longest scan         |
+|------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|----------------------|
+| 300 DPI                                                                                                                                  | 2,550 pixels (8.5 in) | 10,800 lines (36 in) |
+| 600 DPI                                                                                                                                  | 5,100 pixels (8.5 in) | 21,600 lines (36 in) |
+
+300 DPI is the default. Each scan arrives as a complete, uncropped PNG with its resolution recorded, and the review screen described in [Review and Edit Scans](/docs/scanning/review-and-edit-scans) opens next.
+
+## Scanner Light While Ivrato Is Open
+
+Ivrato keeps the Z300 started up for as long as the app is open, which is a <Terminology title="A device kept ready while Ivrato runs" to="/docs/reference/terminology#retained-session">retained session</Terminology>.
+
+- While Ivrato starts the scanner, its status shows "Preparing".
+- Once the scanner is ready, its light turns blue and stays blue between scans.
+- When you quit Ivrato or forget the scanner, Ivrato returns it to idle and the light turns yellow.
+
+## Calibration
+
+Ivrato doesn't offer <Terminology title="Scanner maintenance that measures the sensor with a sheet" to="/docs/reference/terminology#calibration">calibration</Terminology> for the Z300 yet. Each scan uses the <Terminology title="Calibration data stored in the scanner itself" to="/docs/reference/terminology#manufacturer-calibration">manufacturer calibration</Terminology> stored in the scanner's own memory.
+
+To <Terminology title="Scanner maintenance that measures the sensor with a sheet" to="/docs/reference/terminology#calibration">calibrate</Terminology> the scanner again, quit Ivrato and run the procedure in Plustek's software with the Z300 <Terminology title="Manufacturer sheet used only for scanner calibration" to="/docs/reference/terminology#calibration-sheet">calibration sheet</Terminology>. The [Plustek ePhoto Z300 support page](https://plustek.com/us/products/film-photo-scanners/ephoto-z300/support.php) has the user manual.
+
+## Identity and USB Ports
+
+Ivrato identifies the scanner by its <Terminology title="Vendor and product numbers that identify a USB model" to="/docs/reference/terminology#usb-id">USB ID</Terminology> and the USB port it's connected to. After you move it to another port, it appears as a new device, so it's recommended to forget the old entry and add the scanner again.
+
+## Related
+
+- [Scan a Photo](/docs/scanning/scan-a-photo)
+- [Review and Edit Scans](/docs/scanning/review-and-edit-scans)
+- [Device Compatibility](/docs/devices/compatibility)

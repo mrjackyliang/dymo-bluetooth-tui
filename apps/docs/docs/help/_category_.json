@@ -1,0 +1,10 @@
+{
+  "label": "Help",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Fix common device, printing, scanning, and sync problems, and gather the details a useful bug report needs."
+  }
+}

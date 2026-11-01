@@ -1,0 +1,10 @@
+{
+  "label": "Library",
+  "position": 6,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Browse and manage saved prints and scans, understand how iCloud sync replaces data, and move your Library with archives."
+  }
+}

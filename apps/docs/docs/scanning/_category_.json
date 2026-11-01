@@ -1,0 +1,10 @@
+{
+  "label": "Scanning",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Scan photos, review the crop and tone of each scan, and choose which files Library keeps."
+  }
+}

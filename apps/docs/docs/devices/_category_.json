@@ -1,0 +1,10 @@
+{
+  "label": "Devices",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "See which printers and scanners work today, add hardware or a demo device, and review the limits of each model."
+  }
+}

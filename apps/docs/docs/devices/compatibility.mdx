@@ -1,0 +1,69 @@
+---
+id: compatibility
+title: Device Compatibility
+description: Check which printers and scanners work with Ivrato today, on which platforms, and which support state each model has reached in physical testing.
+sidebar_position: 1
+keywords:
+  - ivrato
+  - device compatibility
+  - support states
+  - printers
+  - scanners
+  - qualification
+tags:
+  - devices
+  - compatibility
+---
+
+import { Terminology } from '@cbnventures/docusaurus-preset-nova/blocks';
+
+Check which printers and scanners work with Ivrato today and how much tested evidence backs each model.
+
+## Support States
+
+Ivrato uses four <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">support states</Terminology>, and each one needs more evidence than the one before it.
+
+| State                                                                                                                                                      | Meaning                                                                                                                                                                                                                                        |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <Terminology title="Known hardware whose printing or scanning stays off" to="/docs/reference/terminology#recognized-device">Recognized</Terminology>       | Ivrato knows the hardware's identity but doesn't turn on printing or scanning for it.                                                                                                                                                          |
+| <Terminology title="Maintainer-directed physical testing of a candidate model" to="/docs/reference/terminology#qualification">Qualification</Terminology>  | Maintainers are testing the model on physical hardware.                                                                                                                                                                                        |
+| <Terminology title="Required workflows passed on hardware with reviewed evidence" to="/docs/reference/terminology#verified-support">Verified</Terminology> | The model's required workflows completed on physical hardware with reviewed evidence.                                                                                                                                                          |
+| <Terminology title="A verified model enabled in a production release" to="/docs/reference/terminology#supported-device">Supported</Terminology>            | A <Terminology title="Required workflows passed on hardware with reviewed evidence" to="/docs/reference/terminology#verified-support">Verified</Terminology> model is enabled in a production release and listed in its support documentation. |
+
+Two more labels describe hardware without being states:
+
+- **<Terminology title="A studied model with no Ivrato adapter yet" to="/docs/reference/terminology#research-target">Research target</Terminology>** — The project studies the model, but Ivrato has no <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> for it.
+- **Not available** — The platform can't use the model's connection in Ivrato.
+
+:::info
+No model is <Terminology title="A verified model enabled in a production release" to="/docs/reference/terminology#supported-device">Supported</Terminology> yet. The project records a state only for the Plustek ePhoto Z300 so far, and the app doesn't display states.
+:::
+
+## Current Hardware
+
+| Model                                                           | Connection | iPhone and iPad                                                                                                                               | Mac                                                                                                                                           | <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">Support state</Terminology>           |
+|-----------------------------------------------------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [DYMO LetraTag 200B](/docs/devices/dymo-letratag-200b)          | Bluetooth  | Prints                                                                                                                                        | Prints                                                                                                                                        | Not assigned yet                                                                                                                                          |
+| [Plustek ePhoto Z300 (M21U)](/docs/devices/plustek-ephoto-z300) | USB        | Not available                                                                                                                                 | Scans                                                                                                                                         | <Terminology title="Maintainer-directed physical testing of a candidate model" to="/docs/reference/terminology#qualification">Qualification</Terminology> |
+| Plustek ePhoto Z300 (M11U)                                      | USB        | Not available                                                                                                                                 | Hidden                                                                                                                                        | <Terminology title="Known hardware whose printing or scanning stays off" to="/docs/reference/terminology#recognized-device">Recognized</Terminology>      |
+| American Crafts PrintMaker                                      | Not known  | No <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> | No <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology> | <Terminology title="A studied model with no Ivrato adapter yet" to="/docs/reference/terminology#research-target">Research target</Terminology>            |
+
+- The LetraTag works in current development builds, but the project hasn't assigned it a <Terminology title="How much tested evidence backs a hardware model" to="/docs/reference/terminology#support-state">support state</Terminology>.
+- Ivrato hides the M11U from device searches, so it never appears in **Pair a Device**.
+- The PrintMaker has no <Terminology title="Translator between Ivrato and one device family" to="/docs/reference/terminology#device-adapter">adapter</Terminology>, so Ivrato can't find it or print to it.
+
+## Demo Devices
+
+The Demo Printer and the Demo Photo Scanner are simulations built into the app. They help you try Ivrato, but they never count as evidence that a physical model works.
+
+See [Demo Devices](/docs/devices/demo-devices) for what each one does.
+
+## How a Model Moves Up
+
+A model moves up through the states only with physical testing and reviewed evidence. The planned <Terminology title="Maintainer-directed physical testing of a candidate model" to="/docs/reference/terminology#qualification">qualification</Terminology> process, with official test builds and diagnostic exports, isn't built yet, as [Hardware Qualification](/docs/contributing/hardware-qualification) explains.
+
+## Related
+
+- [Pair a Device](/docs/devices/pair-a-device)
+- [DYMO LetraTag 200B](/docs/devices/dymo-letratag-200b)
+- [Plustek ePhoto Z300](/docs/devices/plustek-ephoto-z300)
